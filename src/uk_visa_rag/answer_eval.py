@@ -48,8 +48,8 @@ def cites_any(answer: str, titles: list[str]) -> bool:
     return any(k in a for t in titles for k in section_keys(t))
 
 
-JUDGE_PROMPT = """You are grading an answer from a question-answering system about the UK
-Immigration Rules. Be strict and literal.
+JUDGE_PROMPT = """Context given to a question-answering system about the UK Immigration Rules:
+{context}
 
 Question:
 {question}
@@ -57,13 +57,10 @@ Question:
 Reference answer (written by a person from the rule text):
 {reference}
 
-Context the system was given:
-{context}
-
 System answer:
 {answer}
 
-Grade three things:
+You are grading the system answer. Be strict and literal. Grade three things:
 1. "correct": "yes" if the system answer agrees with the reference answer on every key
    fact (amounts, durations, conditions); "partial" if it gets some key facts right and
    misses or contradicts others; "no" if it is wrong or does not answer.
@@ -84,7 +81,13 @@ class OllamaJudge:
     model: str = "llama3:8b"
     host: str = "http://localhost:11434"
     options: dict = field(
-        default_factory=lambda: {"temperature": 0.0, "seed": 0, "num_predict": 200, "num_ctx": 8192}
+        default_factory=lambda: {
+            "temperature": 0.0,
+            "seed": 0,
+            "num_predict": 200,
+            "num_ctx": 8192,
+            "num_thread": 4,
+        }
     )
 
     def __post_init__(self) -> None:

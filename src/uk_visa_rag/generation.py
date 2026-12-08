@@ -65,7 +65,13 @@ class OllamaGenerator:
     model: str = "mistral:instruct"
     host: str = "http://localhost:11434"
     options: dict = field(
-        default_factory=lambda: {"temperature": 0.0, "seed": 0, "num_predict": 400, "num_ctx": 8192}
+        default_factory=lambda: {
+            "temperature": 0.0,
+            "seed": 0,
+            "num_predict": 400,
+            "num_ctx": 8192,
+            "num_thread": 4,
+        }
     )
     last_stats: dict = field(default_factory=dict, repr=False)
 
