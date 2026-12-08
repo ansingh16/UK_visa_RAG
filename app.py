@@ -1,20 +1,18 @@
 """Gradio chat UI for the UK immigration rules RAG chatbot.
 
-Thin front end over ``uk_visa_rag.RAGPipeline``: it takes a question, runs the
-retrieval-augmented chain against a local Ollama model, and shows the answer with
-links back to the GOV.UK sections it drew on.
+Thin front end over ``uk_visa_rag.pipeline.RAGPipeline``: it takes a question,
+retrieves passages from the frozen snapshot of the rules, asks a local Ollama model,
+and shows the answer with links back to the GOV.UK sections it drew on. Each question
+is answered on its own; earlier turns are shown but not sent to the model.
 
-Run locally (needs Ollama running and the scraped corpus in ``data/``)::
+Run locally (needs Ollama running)::
 
-    pip install -e ".[app]"
-    python app.py
+    uv sync --extra app
+    uv run python app.py
 
-Configuration is read from the environment so the same file can run locally or on
-a host with a different model/endpoint:
+Configuration is read from the environment:
 
-    UK_VISA_DATA_DIR    corpus directory (default: data)
-    UK_VISA_INDEX_DIR   FAISS index directory; built from the corpus if absent
-                        (default: faiss_index)
+    UK_VISA_SNAPSHOT    snapshot file (default: data/snapshot/rules_2026-12-08.jsonl.gz)
     UK_VISA_LLM_MODEL   Ollama model name (default: mistral:instruct)
     OLLAMA_URL          Ollama server URL (default: http://localhost:11434)
 """
@@ -28,13 +26,13 @@ from pathlib import Path
 
 import gradio as gr
 
-# Allow running straight from a checkout without `pip install -e .`
+# Allow running straight from a checkout without installing the package
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
-from uk_visa_rag import RAGPipeline  # noqa: E402
+from uk_visa_rag.generation import OllamaGenerator  # noqa: E402
+from uk_visa_rag.pipeline import DEFAULT_SNAPSHOT, RAGPipeline  # noqa: E402
 
-DATA_DIR = os.environ.get("UK_VISA_DATA_DIR", "data")
-INDEX_DIR = os.environ.get("UK_VISA_INDEX_DIR", "faiss_index")
+SNAPSHOT = os.environ.get("UK_VISA_SNAPSHOT", str(DEFAULT_SNAPSHOT))
 LLM_MODEL = os.environ.get("UK_VISA_LLM_MODEL", "mistral:instruct")
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
 
@@ -59,15 +57,10 @@ INTRO = (
 def get_pipeline() -> RAGPipeline:
     """Build the RAG pipeline once and reuse it across requests.
 
-    Cached because loading the embedding model and FAISS index is expensive; the
+    Cached because loading the models and embedding the chunks is expensive; the
     first question pays that cost, the rest are fast.
     """
-    return RAGPipeline.from_data_dir(
-        data_dir=DATA_DIR,
-        index_dir=INDEX_DIR,
-        llm_model=LLM_MODEL,
-        ollama_url=OLLAMA_URL,
-    )
+    return RAGPipeline.from_snapshot(OllamaGenerator(LLM_MODEL, OLLAMA_URL), SNAPSHOT)
 
 
 def _format_sources(sources: list[dict]) -> str:
@@ -94,17 +87,24 @@ def _add_user_message(message: str, history: list[dict]) -> tuple[str, list[dict
     return "", history + [{"role": "user", "content": message}]
 
 
+def _text(content) -> str:
+    """Gradio 6 returns message content as a list of parts; earlier versions as a string."""
+    if isinstance(content, str):
+        return content
+    return " ".join(p.get("text", "") for p in content if isinstance(p, dict))
+
+
 def _answer(history: list[dict]) -> list[dict]:
     """Run the pipeline on the latest user turn and append the assistant reply."""
-    question = history[-1]["content"]
+    if not history or history[-1]["role"] != "user":
+        return history  # empty submit: nothing new to answer
+    question = _text(history[-1]["content"])
     try:
-        answer, sources = get_pipeline().query(question)
-        reply = answer + _format_sources(sources)
+        answer = get_pipeline().answer(question)
+        sources = [{"title": c.title, "url": c.web_url} for c in answer.chunks]
+        reply = answer.text + _format_sources(sources)
     except FileNotFoundError:
-        reply = (
-            "I can't find the immigration-rules corpus. Run the scraper first "
-            "(`ImmigrationRulesScraper().fetch_and_save()`) so there's data to search."
-        )
+        reply = f"I can't find the rules snapshot at {SNAPSHOT}."
     except Exception as exc:  # noqa: BLE001 - surface any backend error in the chat
         reply = (
             f"Something went wrong reaching the model backend ({exc}). "
@@ -114,11 +114,7 @@ def _answer(history: list[dict]) -> list[dict]:
 
 
 def _reset() -> list[dict]:
-    """Clear both the visible chat and the pipeline's conversation memory."""
-    try:
-        get_pipeline().clear_memory()
-    except Exception:  # noqa: BLE001 - nothing to clear if the pipeline never built
-        pass
+    """Clear the visible chat (the pipeline keeps no memory)."""
     return []
 
 
@@ -126,7 +122,7 @@ def build_demo() -> gr.Blocks:
     """Assemble the Gradio interface (kept as a function so tests can import it)."""
     with gr.Blocks(title="UK Immigration Rules Assistant") as demo:
         gr.Markdown(INTRO)
-        chatbot = gr.Chatbot(type="messages", height=460, show_copy_button=True)
+        chatbot = gr.Chatbot(height=460, buttons=["copy"])
         question = gr.Textbox(
             label="Your question",
             placeholder="e.g. What visa do I need to work in the UK?",
@@ -138,9 +134,9 @@ def build_demo() -> gr.Blocks:
         gr.Examples(EXAMPLE_QUESTIONS, inputs=question, label="Example questions")
 
         for trigger in (question.submit, ask.click):
-            trigger(
-                _add_user_message, [question, chatbot], [question, chatbot], queue=False
-            ).then(_answer, chatbot, chatbot)
+            trigger(_add_user_message, [question, chatbot], [question, chatbot], queue=False).then(
+                _answer, chatbot, chatbot
+            )
         clear.click(_reset, None, chatbot, queue=False)
 
     return demo
