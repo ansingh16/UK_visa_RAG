@@ -4,26 +4,56 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "uk-visa-rag"
-version = "0.1.0"
-description = "RAG chatbot for UK immigration rules using GOV.UK data"
-requires-python = ">=3.10"
+version = "0.2.0"
+description = "Retrieval-augmented question answering over the UK Immigration Rules, with an evaluation set"
+readme = "README.md"
+requires-python = ">=3.12"
 license = {text = "MIT"}
 dependencies = [
-    "requests",
-    "pandas",
-    "beautifulsoup4",
-    "sentence-transformers",
-    "ollama",
-    "langchain",
-    "langchain-community",
-    "langchain-huggingface",
-    "langchain-ollama",
-    "faiss-cpu",
+    "beautifulsoup4>=4.12",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "rank-bm25>=0.2.2",
+    "requests>=2.32",
+    "sentence-transformers>=3.0",
+    "torch>=2.3",
+    "ollama>=0.4",
 ]
 
 [project.optional-dependencies]
-app = ["gradio>=4.0"]
-dev = ["pytest", "ruff"]
+app = ["gradio>=5.0"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "matplotlib>=3.9",
+    "nbconvert>=7.16",
+    "nbformat>=5.10",
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["notebooks/archive"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,5 +1,6 @@
-data/
-faiss_index/
+# raw API cache and embedding caches stay local; the frozen snapshot is committed
+data/*
+!data/snapshot/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

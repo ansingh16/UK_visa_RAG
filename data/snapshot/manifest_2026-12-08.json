@@ -1,0 +1,714 @@
+{
+  "source": "https://www.gov.uk/guidance/immigration-rules",
+  "licence": "Contains public sector information licensed under the Open Government Licence v3.0. Immigration Rules text is Crown copyright.",
+  "fetched_at": "2026-12-08T16:08:01+00:00",
+  "fetched_until": "2026-12-08T16:09:45+00:00",
+  "index_public_updated_at": "2026-11-30T07:36:53+00:00",
+  "n_sections": 100,
+  "n_words": 434505,
+  "sections": [
+    {
+      "section_id": "immigration-rules-index",
+      "title": "Immigration Rules: Index",
+      "public_updated_at": "2026-10-08T09:34:13+01:00",
+      "html_sha256": "2f0d639dd39c812d4a2461c5720fa67d8c8442f850f54168a1f50f9ff18dc3f5",
+      "n_words": 1535
+    },
+    {
+      "section_id": "immigration-rules-introduction",
+      "title": "Immigration Rules: introduction",
+      "public_updated_at": "2026-10-08T07:15:58+01:00",
+      "html_sha256": "ebeca3197e5371651bd135dc112c2d9e8f5245eb05dc6fcd112063e5fcbe9f0a",
+      "n_words": 14472
+    },
+    {
+      "section_id": "immigration-rules-part-1-leave-to-enter-or-stay-in-the-uk",
+      "title": "Immigration Rules part 1: leave to enter or stay in the UK",
+      "public_updated_at": "2026-10-08T07:44:06+01:00",
+      "html_sha256": "06765f5c2c6fe27cda8b0662f368c19e7fcc9eaec46aae852fef56f2be85d8f0",
+      "n_words": 7058
+    },
+    {
+      "section_id": "immigration-rules-part-2-transitional-provisions",
+      "title": "Immigration Rules part 2: transitional provisions",
+      "public_updated_at": "2020-12-01T07:31:20+00:00",
+      "html_sha256": "0361c45c3db5c8bcab094b14c3729852e3fd1dd68a6974e33056b4d028eb0dc6",
+      "n_words": 19
+    },
+    {
+      "section_id": "immigration-rules-part-3-students",
+      "title": "Immigration Rules part 3: students",
+      "public_updated_at": "2020-12-01T07:54:50+00:00",
+      "html_sha256": "d26e8ad281e28d39adf44eda2fffefc4a0a5e1998a4ccf9ccc920c90b8859540",
+      "n_words": 773
+    },
+    {
+      "section_id": "immigration-rules-part-4-work-experience",
+      "title": "Immigration Rules part 4: work experience",
+      "public_updated_at": "2020-12-01T07:54:50+00:00",
+      "html_sha256": "0b77231ed9ab90882762575d30b33313048bf3dc028fd95ae4c1cadf9daab21b",
+      "n_words": 334
+    },
+    {
+      "section_id": "immigration-rules-part-5-working-in-the-uk",
+      "title": "Immigration Rules part 5: working in the UK",
+      "public_updated_at": "2026-08-03T08:09:23+01:00",
+      "html_sha256": "7274596c230c75bfb269194393b535275cd334a10deb410d228711239b059872",
+      "n_words": 4724
+    },
+    {
+      "section_id": "immigration-rules-part-6-self-employment-and-business-people",
+      "title": "Immigration Rules part 6: self-employment and business people",
+      "public_updated_at": "2020-12-01T07:57:50+00:00",
+      "html_sha256": "5a97d90495c32efa51e102505c1ad89a0137d59b5011817a5c2d180b556abbd4",
+      "n_words": 1037
+    },
+    {
+      "section_id": "immigration-rules-part-6a-the-points-based-system",
+      "title": "Immigration Rules part 6A: the points-based system",
+      "public_updated_at": "2026-04-08T07:49:03+01:00",
+      "html_sha256": "43f69ff2d7ea39c4ddd69f85625713807b459cf8744315f158539475fbabac2a",
+      "n_words": 3850
+    },
+    {
+      "section_id": "immigration-rules-part-7-other-categories",
+      "title": "Immigration Rules part 7: other categories",
+      "public_updated_at": "2025-11-11T08:30:45+00:00",
+      "html_sha256": "5f4e55f9ef2268a6fb69984fc3ea53e548f4b4b179c16a2ef243dd55d2c0a37d",
+      "n_words": 4007
+    },
+    {
+      "section_id": "immigration-rules-part-8-family-members",
+      "title": "Immigration Rules part 8: family members",
+      "public_updated_at": "2026-08-03T08:17:40+01:00",
+      "html_sha256": "7731d8edbae979a97fed4cb763a6dfe1ea41a84a4b8dc4da4a157f78609093a0",
+      "n_words": 21926
+    },
+    {
+      "section_id": "immigration-rules-part-suitability",
+      "title": "Immigration Rules: Part Suitability",
+      "public_updated_at": "2026-10-08T09:30:36+01:00",
+      "html_sha256": "da34cc0208576c3e02c0f3672846efba86dd563fb9173a865266b3ac2cc0c799",
+      "n_words": 5981
+    },
+    {
+      "section_id": "immigration-rules-part-11-asylum",
+      "title": "Immigration Rules part 11: asylum",
+      "public_updated_at": "2026-08-03T08:22:28+01:00",
+      "html_sha256": "b3fb0627141672df41b98f601232f53b0fba2a2cc5a2651979cd45137db078e6",
+      "n_words": 10098
+    },
+    {
+      "section_id": "immigration-rules-part-11a-temporary-protection",
+      "title": "Immigration Rules part 11A: temporary protection",
+      "public_updated_at": "2017-01-27T15:12:51+00:00",
+      "html_sha256": "1595573a9e9fce2961ffd62106ba1e922b56d3027a2f4dbb27a822286933545b",
+      "n_words": 957
+    },
+    {
+      "section_id": "immigration-rules-part-11b",
+      "title": "Immigration Rules part 11B",
+      "public_updated_at": "2026-03-26T08:59:32+00:00",
+      "html_sha256": "90230a3280c9f31e626d3c3d03503c7001921c446a5c5cff77215b2980585dda",
+      "n_words": 1144
+    },
+    {
+      "section_id": "immigration-rules-part-12-procedure-and-rights-of-appeal",
+      "title": "Immigration Rules part 12: Procedure and rights of appeal",
+      "public_updated_at": "2026-04-08T07:51:23+01:00",
+      "html_sha256": "513ed49500969f307511e9cc9b1dbb8d21a808ed90da8313dc8b2baa27c42883",
+      "n_words": 729
+    },
+    {
+      "section_id": "immigration-rules-part-13-deportation",
+      "title": "Immigration Rules part 13: deportation",
+      "public_updated_at": "2026-08-03T08:25:01+01:00",
+      "html_sha256": "06d6f0536f9576254a86b6c4d5f4f6b6d4de5cde79fce9cbe6f6819a3a9674f6",
+      "n_words": 1369
+    },
+    {
+      "section_id": "immigration-rules-part-14-stateless-persons",
+      "title": "Immigration Rules part 14: stateless persons",
+      "public_updated_at": "2025-11-11T08:24:11+00:00",
+      "html_sha256": "6c3b295a1e4fc8ac38e2c43390d8296421cf01b22a3f613e05d0b1f2f9cc536c",
+      "n_words": 269
+    },
+    {
+      "section_id": "immigration-rules-appendix-a-attributes",
+      "title": "Immigration Rules Appendix A: attributes",
+      "public_updated_at": "2026-10-08T08:43:29+01:00",
+      "html_sha256": "912308afb2717cbdb56026b8e4b2c0fda5b0f0b5d0999f5d6066b542e9c2a16b",
+      "n_words": 12203
+    },
+    {
+      "section_id": "immigration-rules-appendix-administrative-review",
+      "title": "Immigration Rules Appendix Administrative Review",
+      "public_updated_at": "2026-10-08T08:55:36+01:00",
+      "html_sha256": "ed8919feceec964f699a5c29f483d4c9664b343a8deaef33c41b44920dbb9a3c",
+      "n_words": 1924
+    },
+    {
+      "section_id": "immigration-rules-appendix-hm-armed-forces",
+      "title": "Immigration Rules Appendix HM Armed Forces",
+      "public_updated_at": "2026-08-03T08:31:31+01:00",
+      "html_sha256": "0919ddd2faed79bd024e2af6e4afc58d8defd8d426cdc3c703651838c1c30c57",
+      "n_words": 7263
+    },
+    {
+      "section_id": "immigration-rules-appendix-international-armed-forces-and-international-civilian-employees",
+      "title": "Immigration Rules Appendix International Armed Forces and International Civilian Employees",
+      "public_updated_at": "2026-08-03T08:35:35+01:00",
+      "html_sha256": "63816aa068185783a342cd303dd9c7118b8c9ae85ce92828f55a311e6dff82e9",
+      "n_words": 2711
+    },
+    {
+      "section_id": "immigration-rules-appendix-e-maintenance-funds-for-the-family-of-relevant-points-based-system-migrants",
+      "title": "Immigration Rules Appendix E",
+      "public_updated_at": "2021-01-18T13:52:21+00:00",
+      "html_sha256": "5d01eec1d40622a10b164f8ddcad9d53f4c5778e58663cf504184e8f6814309a",
+      "n_words": 515
+    },
+    {
+      "section_id": "immigration-rules-appendix-ecaa-extension-of-stay",
+      "title": "Immigration Rules Appendix ECAA: Extension of Stay",
+      "public_updated_at": "2026-08-03T09:54:20+01:00",
+      "html_sha256": "f308cc0e5e2e293179d750fc771121554fd0cbde8257fdf200faa15d93a09a27",
+      "n_words": 2692
+    },
+    {
+      "section_id": "immigration-rules-appendix-ecaa-settlement-ecaa-nationals-and-settlement",
+      "title": "Immigration Rules Appendix ECAA Settlement: ECAA nationals and settlement",
+      "public_updated_at": "2025-12-30T08:09:17+00:00",
+      "html_sha256": "9dd7c484797d3c1a43c3f997a090dec36228e629e969ef1abe8842b3ec543970",
+      "n_words": 2473
+    },
+    {
+      "section_id": "immigration-rules-appendix-eu",
+      "title": "Immigration Rules Appendix EU",
+      "public_updated_at": "2026-10-08T09:31:16+01:00",
+      "html_sha256": "0f6d17518a1590c4f992e6063706c2434e9a57886c7dabb7ffcee65a2d5f0774",
+      "n_words": 34480
+    },
+    {
+      "section_id": "immigration-rules-appendix-eu-family-permit",
+      "title": "Immigration Rules Appendix EU (Family Permit)",
+      "public_updated_at": "2026-10-08T09:46:35+01:00",
+      "html_sha256": "7a56bf2487ba706713b36b66bba29d7f75be342f6deb125e113facf689327b35",
+      "n_words": 17090
+    },
+    {
+      "section_id": "immigration-rules-appendix-fm-family-members",
+      "title": "Immigration Rules Appendix FM: family members",
+      "public_updated_at": "2026-10-08T07:53:21+01:00",
+      "html_sha256": "8e730790ae9670e17645558516edafaa940da2bf9f31741384b1d1f220b85db6",
+      "n_words": 14660
+    },
+    {
+      "section_id": "immigration-rules-appendix-fm-se-family-members-specified-evidence",
+      "title": "Immigration Rules Appendix FM-SE: family members specified evidence",
+      "public_updated_at": "2026-03-26T09:03:14+00:00",
+      "html_sha256": "f34ccddfd5b9b9d9577c19b009428386ecd6c4246802b879af2c6fd84664b815",
+      "n_words": 12993
+    },
+    {
+      "section_id": "immigration-rules-appendix-koll",
+      "title": "Immigration Rules Appendix KoLL",
+      "public_updated_at": "2026-03-26T09:33:27+00:00",
+      "html_sha256": "ca5ba8e521a5f88fc49540f9f605cd85cc9d30434e2e13fbd444ec296d2941bd",
+      "n_words": 4272
+    },
+    {
+      "section_id": "immigration-rules-appendix-o-approved-english-language-tests",
+      "title": "Immigration rules Appendix O: approved English language tests",
+      "public_updated_at": "2019-10-01T10:37:02+01:00",
+      "html_sha256": "c3759b82a47482d0fd84bdd683b8f2bb71ea04c7e695f93b6c17296ff734684d",
+      "n_words": 1
+    },
+    {
+      "section_id": "immigration-rules-appendix-sn-service-of-notices",
+      "title": "Immigration Rules Appendix SN: Service of notices",
+      "public_updated_at": "2018-11-01T10:55:30+00:00",
+      "html_sha256": "3887dd181db09a9cbafdcd4bf132dad390bd4b9aa6008a44b75a57492fe359e2",
+      "n_words": 761
+    },
+    {
+      "section_id": "immigration-rules-appendix-settlement-protection",
+      "title": "Immigration Rules Appendix Settlement Protection",
+      "public_updated_at": "2026-04-08T08:02:26+01:00",
+      "html_sha256": "77f7d77768ee14da7409101917e12301c25b1df6c2ed211521acb3eb54ede8c9",
+      "n_words": 1760
+    },
+    {
+      "section_id": "immigration-rules-appendix-v-visitor",
+      "title": "Immigration Rules Appendix V: Visitor",
+      "public_updated_at": "2026-10-08T08:00:54+01:00",
+      "html_sha256": "1508ce660a666d4935c2030fa7accb543fbe50b380c5f02a36d1febc11467141",
+      "n_words": 5374
+    },
+    {
+      "section_id": "immigration-rules-appendix-visitor-permitted-activities",
+      "title": "Immigration Rules Appendix Visitor: Permitted Activities",
+      "public_updated_at": "2026-10-08T08:25:22+01:00",
+      "html_sha256": "5e9695769fd88fc8122c11f165674ec12b93fefde0f070691a1ee90bca78faf6",
+      "n_words": 2335
+    },
+    {
+      "section_id": "immigration-rules-appendix-visitor-visa-national-list",
+      "title": "Immigration Rules Appendix Visitor: Visa national list",
+      "public_updated_at": "2026-03-05T15:00:48+00:00",
+      "html_sha256": "d9c05fa626e66d1d4f1b79f5d47010d83583ee6396316dc22c2c59b3198a788e",
+      "n_words": 903
+    },
+    {
+      "section_id": "immigration-rules-appendix-visitor-permit-free-festival-list",
+      "title": "Immigration Rules Appendix Visitor: Permit Free Festival List",
+      "public_updated_at": "2026-04-02T07:47:23+01:00",
+      "html_sha256": "6983d2a5d9f09f089e73d104899c63a59de20d90a11cd33f20430fef770c9223",
+      "n_words": 323
+    },
+    {
+      "section_id": "immigration-rules-appendix-vip-delegate-visa",
+      "title": "Immigration Rules Appendix VIP Delegate Visa",
+      "public_updated_at": "2025-11-11T12:27:44+00:00",
+      "html_sha256": "8b7f3c88e2f3f9295d4b0d5f42181d0c670d25880f1cbce6f2e6110942b51de9",
+      "n_words": 834
+    },
+    {
+      "section_id": "immigration-rules-appendix-electronic-travel-authorisation",
+      "title": "Immigration Rules Appendix Electronic Travel Authorisation",
+      "public_updated_at": "2026-08-03T08:55:43+01:00",
+      "html_sha256": "9f71122dd3383cd8cb5c879048df51bfb430277d0693826a1ec101ec485c7695",
+      "n_words": 2361
+    },
+    {
+      "section_id": "immigration-rules-appendix-eta-national-list",
+      "title": "Immigration Rules Appendix ETA National List",
+      "public_updated_at": "2026-03-05T15:03:24+00:00",
+      "html_sha256": "b38812df1e81fc69951de54da03a6311de89631b9ffbac351d4b972db2f17777",
+      "n_words": 220
+    },
+    {
+      "section_id": "immigration-rules-appendix-s2-healthcare-visitor",
+      "title": "Immigration Rules Appendix S2 Healthcare Visitor",
+      "public_updated_at": "2023-10-05T13:19:16+01:00",
+      "html_sha256": "0c999cd6542fb20d948867db66c1577ce1ac3584cabaf4bedbb24801a2bde151",
+      "n_words": 2087
+    },
+    {
+      "section_id": "immigration-rules-appendix-student",
+      "title": "Immigration Rules: Appendix Student",
+      "public_updated_at": "2026-11-30T07:36:53+00:00",
+      "html_sha256": "909d315c0cee1ce4dfd2139fbcf114e860b3ad9f9844ea88d891cd21eef3266d",
+      "n_words": 8488
+    },
+    {
+      "section_id": "immigration-rules-appendix-short-term-student-english-language",
+      "title": "Immigration Rules Appendix Short-term Student (English language)",
+      "public_updated_at": "2025-11-11T11:34:12+00:00",
+      "html_sha256": "aacc9d9e6979323dc7108504fd4570c2b890b44549d16c79cd9fff2d34857633",
+      "n_words": 819
+    },
+    {
+      "section_id": "immigration-rules-appendix-child-student",
+      "title": "Immigration Rules Appendix Child Student",
+      "public_updated_at": "2026-10-08T09:00:53+01:00",
+      "html_sha256": "400f3159acd2118d452530fc3302597e7fca33b8558ad01a69a11e07cb87d592",
+      "n_words": 3844
+    },
+    {
+      "section_id": "immigration-rules-appendix-parent-of-a-child-student",
+      "title": "Immigration Rules Appendix Parent of a Child Student",
+      "public_updated_at": "2026-08-03T09:04:02+01:00",
+      "html_sha256": "c07cdc6003612974f3ad6946e5d96847085a81132e9dc9c77eebcc2f35862bb9",
+      "n_words": 1035
+    },
+    {
+      "section_id": "immigration-rules-appendix-graduate",
+      "title": "Immigration Rules Appendix Graduate",
+      "public_updated_at": "2026-08-03T09:10:18+01:00",
+      "html_sha256": "f5f6b46d11096d8b2d5829a50c04c00c0b64f24812c6834035ef68517812e12a",
+      "n_words": 2150
+    },
+    {
+      "section_id": "immigration-rules-appendix-skilled-worker",
+      "title": "Immigration Rules Appendix Skilled Worker",
+      "public_updated_at": "2026-10-08T09:09:34+01:00",
+      "html_sha256": "9dfd210ed456a00a01b87a1fc919937cb4ebae3dc7798adbcd69c06060a6ded4",
+      "n_words": 12554
+    },
+    {
+      "section_id": "immigration-rules-appendix-skilled-occupations",
+      "title": "Immigration Rules Appendix Skilled Occupations",
+      "public_updated_at": "2025-11-11T12:41:03+00:00",
+      "html_sha256": "d3fc065e8e6f20c39590830141db11bca2dc1f154d472a3a91291db3155abcd8",
+      "n_words": 28557
+    },
+    {
+      "section_id": "immigration-rules-appendix-immigration-salary-list",
+      "title": "Immigration Rules Appendix Immigration Salary List",
+      "public_updated_at": "2025-11-11T12:42:52+00:00",
+      "html_sha256": "17cf92a002194d53cbfb510e6768219b6864a9e8362d08722e71a10977143c06",
+      "n_words": 786
+    },
+    {
+      "section_id": "immigration-rules-appendix-global-business-mobility-routes",
+      "title": "Immigration Rules Appendix Global Business Mobility routes",
+      "public_updated_at": "2026-08-03T09:25:40+01:00",
+      "html_sha256": "f597e7e767df949446695f0afa5d9615ee6db41ce9405ed99d6fecfd2719d574",
+      "n_words": 23876
+    },
+    {
+      "section_id": "immigration-rules-appendix-t2-minister-of-religion",
+      "title": "Immigration Rules Appendix T2 Minister of Religion",
+      "public_updated_at": "2026-10-29T07:21:03+00:00",
+      "html_sha256": "229d512476053f7a0b96731e83b042ebecdd4ef50bdc8e687c7d022f0fc58e58",
+      "n_words": 4876
+    },
+    {
+      "section_id": "immigration-rules-appendix-representative-of-an-overseas-business",
+      "title": "Immigration Rules Appendix Representative of an Overseas Business",
+      "public_updated_at": "2026-08-03T09:46:25+01:00",
+      "html_sha256": "b018e746c6500f27722f38591aecca26f3c4f2ebed931d729339e639371bb58a",
+      "n_words": 5304
+    },
+    {
+      "section_id": "immigration-rules-appendix-uk-ancestry",
+      "title": "Immigration Rules Appendix UK Ancestry",
+      "public_updated_at": "2026-08-03T09:50:43+01:00",
+      "html_sha256": "0683b0ae8c47f33a68ac8ec4318837e876aaa8aaffcdbf21cee58f82c7a2a31b",
+      "n_words": 3481
+    },
+    {
+      "section_id": "immigration-rules-appendix-global-talent",
+      "title": "Immigration Rules Appendix Global Talent",
+      "public_updated_at": "2026-08-03T09:59:24+01:00",
+      "html_sha256": "05eb42e0251a7a7547cc43b6365abaf05245a20ace9f65230f18e03f3948684f",
+      "n_words": 8923
+    },
+    {
+      "section_id": "immigration-rules-appendix-global-talent-prestigious-prizes",
+      "title": "Immigration Rules Appendix Global Talent: Prestigious Prizes",
+      "public_updated_at": "2026-08-03T10:08:13+01:00",
+      "html_sha256": "7eb9bdd81cc8b1ccd4e1a7872031ec5c8d3990c1fbe6cdf03c3fd3a4c3a76bd8",
+      "n_words": 1946
+    },
+    {
+      "section_id": "immigration-rules-appendix-high-potential-individual",
+      "title": "Immigration Rules Appendix High Potential Individual",
+      "public_updated_at": "2026-08-03T10:10:39+01:00",
+      "html_sha256": "32e0035120b9b848992607201718fda4c82f91ccc091138a942cc31b979a81f5",
+      "n_words": 2688
+    },
+    {
+      "section_id": "immigration-rules-appendix-scale-up",
+      "title": "Immigration Rules Appendix Scale-up",
+      "public_updated_at": "2026-08-03T10:15:44+01:00",
+      "html_sha256": "5f65044bea618f898de272e9e371cfccf3caf74f2f2c3efa30f0377ae3461a86",
+      "n_words": 6955
+    },
+    {
+      "section_id": "immigration-rules-appendix-start-up",
+      "title": "Immigration Rules Appendix Start-up",
+      "public_updated_at": "2026-10-08T13:03:15+01:00",
+      "html_sha256": "80598becc0b24016297afe03e31380722e86611dc927a6c8c203ec2641b2dc42",
+      "n_words": 1344
+    },
+    {
+      "section_id": "immigration-rules-appendix-innovator-founder",
+      "title": "Immigration Rules Appendix Innovator Founder",
+      "public_updated_at": "2026-08-03T10:23:50+01:00",
+      "html_sha256": "f0232327cd027c77d1beadad3fe7a86a83a01281f8ad1f38fbc5516556389ee5",
+      "n_words": 6018
+    },
+    {
+      "section_id": "immigration-rules-appendix-international-sportsperson",
+      "title": "Immigration Rules Appendix International Sportsperson",
+      "public_updated_at": "2026-08-03T09:07:20+01:00",
+      "html_sha256": "7338007ceaf0091820d8184a0abc6978899ebef66163691d33af3846be113932",
+      "n_words": 5374
+    },
+    {
+      "section_id": "immigration-rules-appendix-sports-governing-bodies",
+      "title": "Immigration Rules Appendix Sports Governing Bodies",
+      "public_updated_at": "2026-04-08T08:10:18+01:00",
+      "html_sha256": "9da31e0e263703e74f62155644f5af4ae403491e333df008d8ba1ef936c63dbb",
+      "n_words": 495
+    },
+    {
+      "section_id": "immigration-rules-appendix-overseas-domestic-worker",
+      "title": "Immigration Rules Appendix Overseas Domestic Worker",
+      "public_updated_at": "2025-11-11T08:24:11+00:00",
+      "html_sha256": "0e065ba86a8d4aae369d1436a28e29fc0b66dc62b7bbc00a813d5fbb813c4ddf",
+      "n_words": 922
+    },
+    {
+      "section_id": "immigration-rules-appendix-domestic-workers-in-a-private-household",
+      "title": "Immigration Rules Appendix Domestic Workers in a Private Household",
+      "public_updated_at": "2026-08-03T10:26:30+01:00",
+      "html_sha256": "1a7ad5077d84cee8218e75cac31c93ab4dffc75f693baa5f3be62522f7edf83f",
+      "n_words": 3553
+    },
+    {
+      "section_id": "immigration-rules-appendix-domestic-worker-who-is-a-victim-of-modern-slavery",
+      "title": "Immigration Rules Appendix Domestic Worker who is a Victim of Modern Slavery",
+      "public_updated_at": "2025-11-11T09:03:12+00:00",
+      "html_sha256": "44e0c725faa361604aaff9ca7af3ecc4961540227ac3e248b238327fa6653437",
+      "n_words": 749
+    },
+    {
+      "section_id": "immigration-rules-appendix-domestic-worker-statement",
+      "title": "Immigration Rules Appendix Domestic Worker Statement",
+      "public_updated_at": "2021-10-11T08:29:22+01:00",
+      "html_sha256": "7c6f3c94f91177254f312b0411c828292fe0ee5edb0b3396549f701a476f9e14",
+      "n_words": 2242
+    },
+    {
+      "section_id": "immigration-rules-appendix-temporary-work-seasonal-worker",
+      "title": "Immigration Rules Appendix Temporary Work - Seasonal Worker",
+      "public_updated_at": "2026-04-08T08:15:18+01:00",
+      "html_sha256": "872566b2ca60c4fee3aba640a903be5750c6fc9f043c7b6aff8cd0f7809fa22f",
+      "n_words": 1661
+    },
+    {
+      "section_id": "immigration-rules-appendix-youth-mobility-scheme",
+      "title": "Immigration Rules Appendix Youth Mobility Scheme",
+      "public_updated_at": "2026-08-03T10:29:30+01:00",
+      "html_sha256": "0813fd8d452dde325b74e5754068da2710ba6970fe0830c3354a3a41625ac76f",
+      "n_words": 1314
+    },
+    {
+      "section_id": "immigration-rules-appendix-youth-mobility-scheme-eligible-nationals",
+      "title": "Immigration Rules Appendix Youth Mobility Scheme: eligible nationals",
+      "public_updated_at": "2026-04-08T08:23:30+01:00",
+      "html_sha256": "86fcce39f59f824f4a509febd386f0e65d9e8d268061d57403e94fb42473e4ae",
+      "n_words": 565
+    },
+    {
+      "section_id": "immigration-rules-appendix-temporary-work-creative-worker",
+      "title": "Immigration Rules Appendix Temporary Work \u2013 Creative Worker",
+      "public_updated_at": "2026-08-03T10:32:22+01:00",
+      "html_sha256": "424e5a6285423eabdb2a5619d89b5459eee459bf48252497196183b34295691b",
+      "n_words": 3497
+    },
+    {
+      "section_id": "immigration-rules-appendix-temporary-work-religious-worker",
+      "title": "Immigration Rules Appendix Temporary Work \u2013 Religious Worker",
+      "public_updated_at": "2026-10-29T07:32:13+00:00",
+      "html_sha256": "06f4c5be6ea6578f61d8b79de57a54552fe983259f6ad0d77af6562bcfcf34f2",
+      "n_words": 3212
+    },
+    {
+      "section_id": "immigration-rules-appendix-temporary-work-charity-worker",
+      "title": "Immigration Rules Appendix Temporary Work - Charity Worker",
+      "public_updated_at": "2026-08-03T10:37:09+01:00",
+      "html_sha256": "c7cad0503ca1ec0bda407252f05097bcec8a16fc42bcd3c91ddcd7253550165e",
+      "n_words": 2702
+    },
+    {
+      "section_id": "immigration-rules-appendix-temporary-work-international-agreement",
+      "title": "Immigration Rules Appendix Temporary Work - International Agreement",
+      "public_updated_at": "2026-08-03T10:41:13+01:00",
+      "html_sha256": "9cd1f956df7f98d747ec00e49e5244c0ffa30ead8b6e41d17d087bb782d02ade",
+      "n_words": 3907
+    },
+    {
+      "section_id": "immigration-rules-appendix-temporary-work-government-authorised-exchange",
+      "title": "Immigration Rules Appendix Temporary Work \u2013 Government Authorised Exchange",
+      "public_updated_at": "2026-08-03T10:44:52+01:00",
+      "html_sha256": "e1fd5227d11ab7389a375e3310214cb9ac1914677255398fc6d524609e785048",
+      "n_words": 3218
+    },
+    {
+      "section_id": "immigration-rules-appendix-government-authorised-exchange-schemes",
+      "title": "Immigration Rules Appendix Government Authorised Exchange schemes",
+      "public_updated_at": "2026-10-08T07:26:47+01:00",
+      "html_sha256": "eaefb8d4072e230533a684fb80bdf57ae3b7890221d138b400cef2d2e1a317f1",
+      "n_words": 1942
+    },
+    {
+      "section_id": "immigration-rules-appendix-t5-creative-workers-codes-of-practice",
+      "title": "Immigration Rules Appendix Creative Worker Codes of Practice",
+      "public_updated_at": "2022-11-09T09:20:57+00:00",
+      "html_sha256": "253d3203ede3dccdc3cedea28c60e4fdafae5cd5529ad6d5c25ec6d2f649e72d",
+      "n_words": 4429
+    },
+    {
+      "section_id": "immigration-rules-appendix-hong-kong-british-national-overseas",
+      "title": "Immigration Rules Appendix Hong Kong British National (Overseas)",
+      "public_updated_at": "2026-10-08T07:31:23+01:00",
+      "html_sha256": "233477ab86f2ef259ffc92e76041d42f052f0d5f8e9bb44f63d41e9461c9ceb0",
+      "n_words": 11337
+    },
+    {
+      "section_id": "immigration-rules-appendix-ukraine-scheme",
+      "title": "Immigration Rules Appendix Ukraine Scheme",
+      "public_updated_at": "2026-04-08T10:08:12+01:00",
+      "html_sha256": "41ed3fbc84288d0b9f5ad01e5f6c5158d4646047c4d0a3131c1403711157ccf1",
+      "n_words": 4199
+    },
+    {
+      "section_id": "immigration-rules-appendix-afghan-relocation-and-assistance-policy-arap",
+      "title": "Immigration Rules Appendix Afghan Relocation and Assistance Policy (ARAP)",
+      "public_updated_at": "2025-11-11T08:58:56+00:00",
+      "html_sha256": "92c59381d6fc861e210162e8b8bbfc40ce47f1bce0dfd9a53f41302885c19d93",
+      "n_words": 2606
+    },
+    {
+      "section_id": "immigration-rules-appendix-uk-european-applicant-transfer-scheme",
+      "title": "Immigration Rules Appendix UK/European Applicant Transfer Scheme",
+      "public_updated_at": "2025-11-11T09:01:42+00:00",
+      "html_sha256": "3328e348f2989b314faa1f75086e17d3aac9990cae27db17cb1bbdcc1c4f901b",
+      "n_words": 1587
+    },
+    {
+      "section_id": "immigration-rules-appendix-temporary-permission-to-stay-for-victims-of-human-trafficking-or-slavery",
+      "title": "Immigration Rules Appendix Temporary Permission to Stay for Victims of Human Trafficking or Slavery",
+      "public_updated_at": "2025-11-11T13:18:56+00:00",
+      "html_sha256": "22f4ece9ad7b163bf7eb3bb145138ffe6a9029dd59e261053d1c4aaff04d1b75",
+      "n_words": 1782
+    },
+    {
+      "section_id": "immigration-rules-appendix-family-reunion-sponsors-with-protection",
+      "title": "Immigration Rules Appendix Family Reunion (Sponsors with Protection)",
+      "public_updated_at": "2025-11-11T09:04:51+00:00",
+      "html_sha256": "17791f3a62ba8255219e8342db3f846dc28ae10251f4d8e9c156b42701ce63b9",
+      "n_words": 368
+    },
+    {
+      "section_id": "immigration-rules-appendix-child-relative-sponsors-with-protection",
+      "title": "Immigration Rules Appendix Child Relative (Sponsors with Protection)",
+      "public_updated_at": "2026-10-08T09:41:43+01:00",
+      "html_sha256": "087a07d51e7295fa02baa54f86fe302acd1f4d212a78b7489fd45bc4fc1b95a6",
+      "n_words": 1557
+    },
+    {
+      "section_id": "immigration-rules-appendix-adult-dependent-relative",
+      "title": "Immigration Rules Appendix Adult Dependent Relative",
+      "public_updated_at": "2026-08-03T10:58:31+01:00",
+      "html_sha256": "cbb65e107438fe95d12d2b5ed2d40755a5869fcafd931ecfa0ac6f7d43136466",
+      "n_words": 2941
+    },
+    {
+      "section_id": "immigration-rules-appendix-long-residence",
+      "title": "Immigration Rules Appendix Long Residence",
+      "public_updated_at": "2026-10-08T07:34:07+01:00",
+      "html_sha256": "b033d09fd2ae1827754418abc49f313d3aa44c64f43ba644c0b7b819b0c36096",
+      "n_words": 2213
+    },
+    {
+      "section_id": "immigration-rules-appendix-victim-of-domestic-abuse",
+      "title": "Immigration Rules Appendix Victim of Domestic Abuse",
+      "public_updated_at": "2026-10-08T07:38:48+01:00",
+      "html_sha256": "f1d2a041a583fb59f3805b4a3f47044d44e940e1942bbc90bb03256698775bfa",
+      "n_words": 1155
+    },
+    {
+      "section_id": "immigration-rules-appendix-bereaved-partner",
+      "title": "Immigration Rules Appendix Bereaved Partner",
+      "public_updated_at": "2026-03-26T08:09:54+00:00",
+      "html_sha256": "c368f06e59a0b5b2bd010d56c5425f38a8ee9c7625cdd51f25fc536621da7184",
+      "n_words": 1221
+    },
+    {
+      "section_id": "immigration-rules-appendix-adoption",
+      "title": "Immigration Rules Appendix Adoption",
+      "public_updated_at": "2025-12-30T07:57:19+00:00",
+      "html_sha256": "c48548f3a9f52893111da8b4602876404964ba4a5ec6305a4be60d9a5072e099",
+      "n_words": 5561
+    },
+    {
+      "section_id": "immigration-rules-appendix-private-life",
+      "title": "Immigration Rules Appendix Private Life",
+      "public_updated_at": "2026-10-08T07:41:18+01:00",
+      "html_sha256": "4e7146ea8c3a791c2626ebd7e1ff6d934e33cf4d5fedfdc0b889d07b4a6085bb",
+      "n_words": 5876
+    },
+    {
+      "section_id": "immigration-rules-appendix-settlement-family-life",
+      "title": "Immigration Rules Appendix Settlement Family Life",
+      "public_updated_at": "2026-08-03T11:06:52+01:00",
+      "html_sha256": "b9261f1d5811693af01bb54de5f1425fc1b4a6cbc1e42501533428349362c53a",
+      "n_words": 3544
+    },
+    {
+      "section_id": "immigration-rules-appendix-gurkha-and-hong-kong-military-unit-veteran-discharged-before-1-july-1997",
+      "title": "Immigration Rules Appendix Gurkha and Hong Kong military unit veteran discharged before 1 July 1997",
+      "public_updated_at": "2026-08-03T11:08:51+01:00",
+      "html_sha256": "119fa8a4989a41a0232b4312b18e7815f2996b575da426e8692abda16e976e4f",
+      "n_words": 2373
+    },
+    {
+      "section_id": "immigration-rules-appendix-atas-academic-technology-approval-scheme-atas",
+      "title": "Immigration Rules Appendix ATAS: Academic Technology Approval Scheme (ATAS)",
+      "public_updated_at": "2024-10-08T10:29:53+01:00",
+      "html_sha256": "b6fa352f3a73791966b51380ca6edecfb00774f21d7852f39aa616245e00bc01",
+      "n_words": 1060
+    },
+    {
+      "section_id": "immigration-rules-appendix-english-language",
+      "title": "Immigration Rules Appendix English Language",
+      "public_updated_at": "2026-03-26T08:31:25+00:00",
+      "html_sha256": "cbaf801599086bb4a4cdecff2ddf5b4780364ac1ad8c9a58b23799c532582c40",
+      "n_words": 1683
+    },
+    {
+      "section_id": "immigration-rules-appendix-kol-uk",
+      "title": "Immigration Rules Appendix KOL UK",
+      "public_updated_at": "2025-04-09T13:01:43+01:00",
+      "html_sha256": "5cc0e047293503addadd3f6ded57cfa93ca7bd1ce1312c5e1e2db2a441f0a9f0",
+      "n_words": 322
+    },
+    {
+      "section_id": "immigration-rules-appendix-finance",
+      "title": "Immigration Rules Appendix Finance",
+      "public_updated_at": "2025-04-09T07:55:00+01:00",
+      "html_sha256": "b3940dc4931199a1a750abaabe279ca75c7c3da5b2572391c49cae8b5b1b86f3",
+      "n_words": 1444
+    },
+    {
+      "section_id": "immigration-rules-appendix-returning-resident",
+      "title": "Immigration Rules Appendix Returning Resident",
+      "public_updated_at": "2025-11-11T09:29:33+00:00",
+      "html_sha256": "79391eee4a4c569d1d182695687d286ebdd44c4d4cee99128c7f13226b386932",
+      "n_words": 666
+    },
+    {
+      "section_id": "immigration-rules-appendix-statelessness",
+      "title": "Immigration Rules Appendix Statelessness",
+      "public_updated_at": "2026-08-03T11:12:09+01:00",
+      "html_sha256": "5b2201a2193066c0db3cfd204fe31d4c004ab3d2d337dd2e38c831d60e9499f0",
+      "n_words": 2493
+    },
+    {
+      "section_id": "immigration-rules-appendix-continuous-residence",
+      "title": "Immigration Rules Appendix Continuous Residence",
+      "public_updated_at": "2025-11-11T07:40:38+00:00",
+      "html_sha256": "2066d9f596613564d66ce15290e0cd11ffedf06fe15e45cbb5bfbe6422fe5364",
+      "n_words": 1886
+    },
+    {
+      "section_id": "immigration-rules-appendix-relationship-with-partner",
+      "title": "Immigration Rules Appendix Relationship with Partner",
+      "public_updated_at": "2025-11-11T08:06:03+00:00",
+      "html_sha256": "7afef5cfeb1e3369de2e760a7c8d48490d612bf77f3bf8bb611dc506c29608a6",
+      "n_words": 601
+    },
+    {
+      "section_id": "immigration-rules-appendix-children",
+      "title": "Immigration Rules Appendix Children",
+      "public_updated_at": "2025-11-11T08:10:22+00:00",
+      "html_sha256": "0df302a0a7bd25d71518ef31a8452fa9d2d0df2508b9590abb3229b794785416",
+      "n_words": 1557
+    },
+    {
+      "section_id": "immigration-rules-appendix-tuberculosis-tb",
+      "title": "Immigration Rules Appendix Tuberculosis (TB)",
+      "public_updated_at": "2023-10-05T09:25:57+01:00",
+      "html_sha256": "dbd3dbab8803f56857e63330bf048010743b7e0b08623a15b209c4f6a9d23714",
+      "n_words": 530
+    }
+  ],
+  "snapshot_id": "2026-12-08",
+  "data_file": "rules_2026-12-08.jsonl.gz",
+  "data_sha256": "ba7d88036603afcdb8a0d66a35ac4f58f9a4136aa6d2344bfe3a16a64285aa51"
+}
