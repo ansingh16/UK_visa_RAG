@@ -57,3 +57,9 @@ select = ["E", "F", "I", "B", "UP"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"notebooks/*" = ["E501", "E402"]
+
+[tool.ruff.format]
+exclude = ["notebooks/*"]
