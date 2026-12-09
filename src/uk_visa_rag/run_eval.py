@@ -206,11 +206,13 @@ def answer_table(df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def prompt_comparison(df: pd.DataFrame, a="baseline", b="decline") -> pd.DataFrame:
+def prompt_comparison(
+    df: pd.DataFrame, a="baseline", b="decline", faithful: bool = False
+) -> pd.DataFrame:
     w = df.pivot_table(
         index=["id", "type", "answerable"],
         columns="prompt",
-        values=["judge_correct", "rule_declined", "cites_gold"],
+        values=["judge_correct", "rule_declined", "cites_gold", "rule_grounded"],
         aggfunc="first",
     ).reset_index()
     rows = []
@@ -219,6 +221,8 @@ def prompt_comparison(df: pd.DataFrame, a="baseline", b="decline") -> pd.DataFra
         ("declined (rule)", "rule_declined", lambda s: s.astype(bool), None),
         ("cites gold section", "cites_gold", lambda s: s.astype(bool), True),
     ]
+    if faithful:
+        checks.insert(1, ("faithful", "rule_grounded", lambda s: s.astype(bool), True))
     for label, col, f, only_answerable in checks:
         groups = (
             [("all answerable", w[w.answerable])]

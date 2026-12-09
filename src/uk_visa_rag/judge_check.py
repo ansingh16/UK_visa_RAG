@@ -74,15 +74,80 @@ def agreement(merged: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def report(answers: pd.DataFrame, d: Path, split: str) -> None:
+    """Answer tables from the reference labels, plus how far the automatic checks agree."""
+    from uk_visa_rag.run_eval import answer_table, prompt_comparison
+
+    sheet = pd.read_csv(d / "sheet.csv", dtype=str).fillna("")
+    key = pd.read_csv(d / "sheet_key.csv")
+    lab = sheet.merge(key, on="sheet_id")[
+        ["gen_key", "human_correct", "human_faithful", "human_declined"]
+    ]
+    df = answers.merge(lab, on="gen_key", how="left")
+    missing = int((df.human_correct == "").sum() + df.human_correct.isna().sum())
+    if missing:
+        raise SystemExit(f"{missing} answers are not labelled yet")
+    labelled = df.assign(judge_correct=df.human_correct, rule_grounded=df.human_faithful.eq("yes"))
+    t = answer_table(labelled).rename(
+        columns=lambda c: (
+            c.replace("(judge, answerable)", "(labels)")
+            .replace("(judge)", "(labels)")
+            .replace("grounded (rule, answerable)", "faithful (labels)")
+        )
+    )
+    c = prompt_comparison(labelled, faithful=True)
+    c["metric"] = c["metric"].str.replace("(judge)", "(labels)", regex=False)
+    auto = df.assign(
+        judge_faithful=df.rule_grounded.map({True: "yes", False: "no"}),
+        judge_declined=df.rule_declined.map({True: "yes", False: "no"}),
+    )
+    agree = agreement(auto)
+    # refusals count as faithful, so also report faithfulness among attempted answers
+    from uk_visa_rag.run_eval import ci
+
+    attempted = []
+    for p, g in labelled[labelled.answerable & ~labelled.human_declined.eq("yes")].groupby(
+        "prompt"
+    ):
+        attempted.append(
+            {
+                "prompt": p,
+                "answers attempted": len(g),
+                "faithful among attempted": ci(g.human_faithful.eq("yes")),
+                "correct among attempted": ci(g.human_correct.eq("yes")),
+            }
+        )
+    out = [
+        f"## Answers on the {split} set, graded with reference labels\n",
+        "Labels by Claude (claude-opus-5-5), blind to prompt and judge; see "
+        "results/judge_check/README.md for the procedure.\n",
+        t.to_markdown(index=False),
+        "\n",
+        "### Answerable questions where the system attempted an answer\n",
+        pd.DataFrame(attempted).to_markdown(index=False),
+        "\n",
+        "## Prompt change: decline vs baseline (paired, labels)\n",
+        c.to_markdown(index=False),
+        "\n",
+        "## How far the automatic checks agree with the labels\n",
+        "correct: llama3:8b judge; faithful: grounding rule; declined: refusal rule.\n",
+        agree.to_markdown(index=False),
+    ]
+    (d / "report.md").write_text("\n".join(out))
+    df.to_csv(d / f"answers_{split}_labelled.csv", index=False)
+    print("\n".join(out))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("action", choices=["sheet", "agree"])
-    ap.add_argument("--n", type=int, default=40)
+    ap.add_argument("action", choices=["sheet", "agree", "report"])
+    ap.add_argument("--split", choices=["dev", "test"], default="dev")
+    ap.add_argument("--n", type=int, default=40, help="sample size; 0 = every answer")
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--dir", type=Path, default=Path("results/judge_check"))
     args = ap.parse_args()
     args.dir.mkdir(parents=True, exist_ok=True)
-    answers = pd.read_csv("results/answers_dev.csv")
+    answers = pd.read_csv(f"results/answers_{args.split}.csv")
 
     if args.action == "sheet":
         from uk_visa_rag.chunking import chunk_sections
@@ -92,15 +157,18 @@ def main() -> None:
         from uk_visa_rag.run_eval import TOP_K, retrievers
         from uk_visa_rag.snapshot import load_snapshot
 
-        items = {it["id"]: it for it in load_items("evalset/dev.jsonl")}
+        items = {it["id"]: it for it in load_items(f"evalset/{args.split}.jsonl")}
         chunks = chunk_sections(load_snapshot(DEFAULT_SNAPSHOT), 200, 40)
         r = retrievers(chunks, "data/cache/emb")["hybrid+rerank"]
-        sample = stratified_sample(answers, args.n, args.seed)
+        if args.n:
+            sample = stratified_sample(answers, args.n, args.seed)
+        else:  # every answer, shuffled so neighbouring rows do not pair the two prompts
+            sample = answers.sample(frac=1, random_state=args.seed).reset_index(drop=True)
         rows, key = [], []
         for i, row in sample.iterrows():
             it = items[row["id"]]
             top = [chunks[h.index] for h in r.search(it["question"], TOP_K)]
-            sid = f"s{i + 1:02d}"
+            sid = f"s{i + 1:03d}"
             rows.append(
                 {
                     "sheet_id": sid,
@@ -145,6 +213,8 @@ def main() -> None:
             ]
         (args.dir / "sheet.md").write_text("\n".join(md))
         print(f"wrote {len(rows)} rows to {args.dir}/sheet.csv and sheet.md")
+    elif args.action == "report":
+        report(answers, args.dir, args.split)
     else:
         sheet = pd.read_csv(args.dir / "sheet.csv", dtype=str).fillna("")
         key = pd.read_csv(args.dir / "sheet_key.csv")
@@ -163,7 +233,7 @@ def main() -> None:
                 {"type": t, "n": len(g), **{r["label"]: r["agreement"] for _, r in a.iterrows()}}
             )
         out = [
-            "## Judge vs human labels (dev sample)\n",
+            f"## Automatic checks vs reference labels ({args.split})\n",
             table.to_markdown(index=False),
             "\n",
             "### Agreement by question type\n",
