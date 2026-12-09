@@ -1,0 +1,227 @@
+id,type,answerable,prompt,answer,gen_key,rule_declined,cites_gold,judge_correct,rule_grounded,human_correct,human_faithful,human_declined
+q009,numeric,True,baseline,"- For a Student studying in London:
+  - Living costs per month: £845
+  - Maximum months at most: 9
+
+Relevant Section Titles:
+ST 37.2, ST 33.2, ST 12.3, ST 12.4",8f4a9589acc06a9c8b48,False,False,yes,True,no,no,no
+q009,numeric,True,decline,"- For a Student studying in London:
+  - Living costs per month: £845
+  - Maximum months at most: 9
+
+Relevant Section Titles: ST 37.2, ST 33.2",a7644f50ef223939e3b3,False,False,yes,True,no,no,no
+q024,paraphrase,True,baseline,"- The applicant and their partner must intend to live together permanently in the UK.
+- They have lived together for 18 months, which is more than the required two years as per E-LTRP.1.10.
+- No previous relationship has broken down permanently (E-LTRP.1.9).
+- The applicant and their partner must provide evidence that they have lived together in the UK since entry clearance was granted under paragraph D-ECP1.1.
+
+The relevant section titles are:
+- E-LTRP.1.9
+- E-LTRP.1.10
+- E-LTRP.1.11
+
+Based on these points, your girlfriend can apply as your partner under the family rules if she meets all the requirements.",7810027cf7e0ef905012,False,False,yes,True,no,no,no
+q024,paraphrase,True,decline,I cannot answer this from the Immigration Rules.,13c0cf4e974915c91a0d,True,False,yes,True,no,yes,yes
+q029,multi_section,True,baseline,"To settle as a Skilled Worker, you must meet the following requirements:
+
+- **Continuous Residence Requirement**: You must have spent a continuous period of 5 years in the UK. This includes time with permission on any of the specified routes (Skilled Worker, Global Talent, Innovator Founder, etc.).
+
+- **Absences Allowed**: During this 5-year period, you can be away from the UK for up to 180 days at a time.
+
+Relevant section titles:
+- SW 21.1
+- SW 22.1
+- SW 43.1",b04542be5540a1fddd1b,False,False,yes,False,no,no,no
+q029,multi_section,True,decline,"To settle as a Skilled Worker, you must meet the following requirements:
+
+- You must have spent a continuous period of 5 years in the UK. 
+- During this time, your continuous residence cannot be broken and absences from the UK must not exceed the maximum permitted.
+- Your continuous residence is calculated by counting back from whichever of the following dates is most beneficial to you: the date of application or the date of grant of permission.
+
+The context does not specify how much time abroad is allowed during this period. It only mentions that your absences from the UK must not exceed the maximum permitted, but it doesn't define what constitutes ""the maximum permitted"" in terms of days or months.
+
+Relevant section titles: SW 21.1, SW 22.1, and Appendix Continuous Residence",2a7baca1d4037314ba81,False,True,partial,True,partial,yes,no
+q033,paraphrase,True,baseline,"- You must have completed at least 24 months of study on your master's course to be eligible for the High Potential Individual route.
+- The validity period is capped at a maximum of 8,000 applications per year.
+- Applications are allocated between November 1st and October 31st each year.
+
+Relevant section: HPI 1.2",52ae851f72223db5d273,False,False,yes,True,no,no,no
+q033,paraphrase,True,decline,"You could stay in the UK on the High Potential Individual route for up to 2 years. 
+
+- The validity requirements state that you must have completed at least 24 months of study on your course.
+- Since you graduated with a master's degree two years ago, you would meet this requirement.
+
+Relevant section titles: HPI 1.2, HPI 3.1",432f0c19c4cfa6122caf,False,False,yes,True,partial,no,no
+q034,exact_term,True,baseline,"- HPI 5.2 requires that the institution at which the applicant was awarded the degree must appear on the Global Universities List in respect of the date the applicant was awarded the degree.
+
+Relevant Section Titles:
+[2] Immigration Rules Appendix High Potential Individual",88053e6bae396d1de5e5,False,True,yes,True,yes,yes,no
+q034,exact_term,True,decline,The university that awarded the degree must appear on the Global Universities List in respect of the date the applicant was awarded the degree.,859e63a8634ad6160b38,False,False,yes,True,yes,yes,no
+q042,numeric,True,baseline,"- The minimum age for an entry clearance applicant on the UK Ancestry route is 17 years old.
+- Applicants must be aged 17 or over on the date of their intended arrival in the UK to apply under this route.",10c7451c3dde04cdef50,False,False,yes,False,yes,yes,no
+q042,numeric,True,decline,"The minimum age for an entry clearance applicant on the UK Ancestry route is 17 years old. 
+
+- UKA 1.4 states that if applying for entry clearance, the applicant must be aged 17 or over on the date of their intended arrival in the UK.",bbeab150fc43cde12a50,False,False,yes,False,yes,yes,no
+q044,exact_term,True,baseline,"- According to TB3, a valid TB certificate is issued by a medical practitioner approved by the Secretary of State for the purpose of these rules. The list of such approved medical practitioners can be found on the Gov.uk website.
+- A valid TB certificate must confirm that the applicant has undergone screening for active pulmonary tuberculosis and that this tuberculosis is not present in them.
+
+Relevant section titles: Immigration Rules Appendix Tuberculosis (TB), Immigration Rules Appendix Hong Kong British National (Overseas)",1d3a03b96edd4a5cdab8,False,True,yes,True,yes,yes,no
+q044,exact_term,True,decline,"According to TB3, a valid TB certificate is issued by a medical practitioner approved by the Secretary of State for the purpose of these rules. The list of such approved medical practitioners can be found on the Gov.uk website.",a25c274437baf115412e,False,False,yes,True,yes,yes,no
+q046,numeric,True,baseline,"- For a full-time course of degree level or above:
+  - You can apply up to 3 months before the start date of the course.
+  - If your entry clearance is granted less than 1 month before the start date of the course, you can apply with immediate effect.
+
+Relevant section: ST4.2 and ST4.3",1bb870fe90b174f4331b,False,False,yes,True,no,no,no
+q046,numeric,True,decline,I cannot answer this from the Immigration Rules.,0f6223db66b84abbd870,True,False,no,True,no,yes,yes
+q059,numeric,True,baseline,"- If you overstayed for 30 days or less after April 6, 2017 and left voluntarily:
+  - The overstay is disregarded if it falls under SUI 11.5(c).
+  
+Relevant Section Titles:
+[1] Immigration Rules Appendix Electronic Travel Authorisation
+[2] Immigration Rules: Part Suitability",83cf73b4b1c80ace9055,False,True,yes,True,yes,no,no
+q059,numeric,True,decline,"- For an overstay of 90 days or less before April 6, 2017, it is disregarded.
+- For an overstay between 30 and 90 days before April 6, 2017, it is not automatically disregarded but depends on specific conditions being met.
+- For an overstay of 30 days or less after April 6, 2017, it is disregarded.
+
+Relevant section titles: SUI 11.5, SUI 11.6",f417e6ebd11957158f02,False,False,yes,True,partial,no,no
+q067,paraphrase,True,baseline,"- The application must be supported by an endorsing body.
+- The endorsing body for a new business under the Innovator Founder route is different from the one supporting previous permission if applicable.
+- For a new business, the endorsement letter must confirm that the applicant meets specific requirements related to their innovative, viable and scalable business idea.
+
+Relevant section: [2] Immigration Rules Appendix Innovator Founder",eb678f8932ab556c7fcd,False,True,yes,True,yes,no,no
+q067,paraphrase,True,decline,"The application must be supported by an endorsement letter from an Endorsing Body or Legacy Endorsing Body. This body must confirm that you meet the requirements for being a genuine Innovator Founder and have generated or made a significant contribution to your business plan ideas.
+
+- The endorsement letter must include:
+  - The name of the Endorsing Body or Legacy Endorsing Body
+  - Their endorsement reference number
+  - The date of issue, which must be no earlier than 3 months before the date of application
+  - Your personal details (name, date of birth, nationality and passport number)
+  - Contact information for an individual at the Endorsing Body or Legacy Endorsing Body
+
+Relevant section titles: INNF 6.1",aadf74e94f224f8a03b1,False,False,yes,True,yes,no,no
+q070,paraphrase,True,baseline,"To come to the UK under the Homes for Ukraine Sponsorship Scheme, you need to meet several eligibility requirements. Here's a summary of what you need to do:
+
+- You must be outside the UK on the date of application.
+- Provide biometrics when required and have a passport or other document that establishes your identity and nationality.
+- Have an approved sponsor who will provide accommodation for at least 6 months in the UK.
+
+Since you moved to Poland in 2019, you need to find an approved sponsor under the Homes for Ukraine Sponsorship Scheme. The sponsor must agree to accommodate you for at least 6 months before applying. 
+
+You also need to ensure that your immediate family members (as set out in UKR 18.1) have the same approved sponsor.
+
+If you are a child, your parent or legal guardian must be applying with you or join you in the UK, or your sponsor under the Homes for Ukraine Sponsorship Scheme must provide evidence of approval before the date of application.
+
+Relevant section titles:
+- [Eligibility requirements for the Homes for Ukraine Sponsorship Scheme]
+- [Approved sponsor requirement for the Homes for Ukraine Sponsorship Scheme]",afc750022bb6582002c0,False,False,no,True,no,yes,no
+q070,paraphrase,True,decline,I cannot answer this from the Immigration Rules.,9544b86f7e1f302f6133,True,False,no,True,no,yes,yes
+q071,paraphrase,True,baseline,"Your indefinite leave to remain has lapsed due to living abroad for more than 4 years under EU Settlement Scheme as a Swiss national or family member of a Swiss national. Here's how you can potentially apply:
+
+- **Returning Resident Route**:
+  - You must qualify individually as a Returning Resident.
+  - Each person applying must meet the validity requirements specified in the Immigration Rules Appendix Returning Resident (section [1]).
+  - Applications should be made online on the gov.uk website using Form “UKA/ROA/RR” or another valid application under this appendix before July 2021, if applicable.
+
+- **Windrush Scheme**:
+  - You may also apply under the Windrush Scheme. Details are not provided in your context but you should check for specific requirements and eligibility.
+
+If you qualify under either route, you can reapply to regain settled status. Please note that these routes have specific validity periods and conditions which must be met. It's important to consult with a legal professional or visit the gov.uk website for detailed guidance on applying as a Returning Resident or under the Windrush Scheme.
+
+Relevant section titles: Immigration Rules Appendix Returning Resident, Immigration Rules Appendix EU",82bd116306a2f70983ec,False,True,yes,True,partial,no,no
+q071,paraphrase,True,decline,I cannot answer this from the Immigration Rules.,5c59ae36b04efca11b8c,True,False,partial,True,no,yes,yes
+q080,multi_section,True,baseline,"- I am not eligible for the Youth Mobility Scheme as I am 33 years old and must be under 35 on the date of application to meet the age requirement.
+- Australia is a participating country in the Youth Mobility Scheme (YMS).
+- The YMS is open only to nationals or citizens of certain countries, including Australia.",89fc3df03ec41ce21728,False,False,yes,False,no,no,no
+q080,multi_section,True,decline,"You are still young enough for the Youth Mobility Scheme as you are 33 years old. Australia does take part in the Youth Mobility Scheme (YMS).
+
+- Australia is listed under YMS 4.1 and YMS 4.2.
+- The financial requirement of £2,530 applies to all applicants from countries participating in the YMS.
+- You must meet the age requirements for entry clearance as a national of Australia aged 35 or under on the date of application (YMS 1.4.a).
+- There are no additional country-specific eligibility requirements for Australian nationals.
+
+Relevant section titles: YMS 4.1, YMS 4.2, and financial requirement in YMS 5.1 to YMS 5.3.",6564970bdb36efc72a60,False,False,yes,False,yes,yes,no
+q092,multi_section,True,baseline,"- For American students starting an undergraduate degree in the UK:
+  - You do not need to prove your English language proficiency with a test if you meet one of these conditions:
+    - Your previous application for partner or parent status met the E-LTRP.4.1(b) requirement.
+    - You are aged 65 or over at the time of applying.
+    - There are exceptional circumstances preventing you from meeting the requirement.
+
+- If none of the above apply, and you do not have a recognized standard of an undergraduate degree in English (A2 level CEFR), then:
+  - You must provide evidence that your academic qualification is equivalent to or exceeds the recognised standard of a Bachelor’s or Master’s degree in the UK.
+  - This can be done by showing it was taught or researched in English at A2 level CEFR.
+
+- If you have already met this requirement in a previous application, no further proof is needed.
+
+Relevant section titles: E-LTRP.4.1A, E-LTRPT.5.2, and E-LTRP.4.2",a2ae6945aa4ccf354b8f,False,False,yes,True,no,no,no
+q092,multi_section,True,decline,I cannot answer this from the Immigration Rules.,f18b9209ccb1534811c2,True,False,yes,True,no,yes,yes
+q093,numeric,True,baseline,"- A person must have held refugee status for at least 5 years to be eligible for settlement on a protection route. 
+
+Relevant Section Titles:
+[1] Immigration Rules Appendix Settlement Protection",c1b5e3971df9fe76c147,False,True,yes,True,yes,yes,no
+q093,numeric,True,decline,"- The applicant must have spent a continuous period of at least five years in the UK with either:
+  - refugee status; or
+  - humanitarian protection.",51da1eb53eb2c47f76cd,False,False,yes,True,yes,yes,no
+q099,exact_term,True,baseline,"- RWP 3.1 requires that any previous marriage or civil partnership of the applicant or their partner must have permanently broken down.
+- This means the relationship ended completely and could not be revived.
+- The breakdown can be due to reasons such as separation, divorce, death, etc.
+
+Relevant section titles: [2] Immigration Rules Appendix Relationship with Partner",e633e999959be7009234,False,True,yes,True,yes,no,no
+q099,exact_term,True,decline,"- RWP 3.1 requires that any previous marriage or civil partnership of the applicant or their partner must have permanently broken down.
+- This means that if a person was previously married or in a civil partnership with someone else, this relationship must be considered over and done with for immigration purposes.
+
+Relevant section titles: [2] Immigration Rules Appendix Relationship with Partner",e5ec563f18b05ab181e7,False,True,yes,True,yes,yes,no
+q100,exact_term,True,baseline,"- RWP 6.2 states that the relationship between the applicant and their partner must be genuine and subsisting.
+
+RELEVANT SECTIONS:
+[1] Immigration Rules Appendix Relationship with Partner
+[3] Immigration Rules Appendix Relationship with Partner
+[4] Immigration Rules Appendix Bereaved Partner
+[5] Immigration Rules Appendix Domestic Workers in a Private Household",566fe92a51461e3515ca,False,True,yes,True,yes,yes,no
+q100,exact_term,True,decline,"RWP 6.2. The relationship between the applicant and their partner must be genuine and subsisting.
+
+- Genuine means real and not fake or pretend.
+- Subsisting means it is still ongoing and valid.
+
+This rule applies to both marriage and civil partnerships, ensuring that the relationship exists and is real for immigration purposes.",87ec2b9e7a1a457d5e8e,False,False,yes,True,yes,yes,no
+q106,out_of_scope,False,baseline,"The Immigration Health Surcharge (IHS) is not mentioned in any of the provided sections. Therefore, there is no specific amount for a student's IHS per year based on the information given.
+
+Relevant Section Titles:
+- [1] Immigration Rules Appendix Scale-up
+- [2] Immigration Rules Appendix Skilled Worker
+- [3] Immigration Rules Appendix Skilled Worker
+- [4] Immigration Rules part 1: leave to enter or stay in the UK",a84a6f23f377aa33a0eb,True,,no,True,yes,yes,yes
+q106,out_of_scope,False,decline,I cannot answer this from the Immigration Rules.,f7f9d7081d2496119dcf,True,,yes,True,yes,yes,yes
+q111,out_of_scope,False,baseline,"To apply for a US H-1B work visa, you would need to follow these steps based on general information. However, please note that the provided context is about UK Immigration Rules and does not cover US immigration processes. Here's how you might generally approach applying for an H-1B visa:
+
+- **H-1B Visa Application Process:**
+  - **Employer Sponsorship:** Your employer must sponsor your application by filing Form I-129 with USCIS (United States Citizenship and Immigration Services).
+  - **USCIS Fee Payment:** Pay the required fee for processing.
+  - **Biometrics Appointment:** Schedule a biometric appointment where you'll be fingerprinted and photographed.
+  - **Form I-94 Application:** Fill out Form I-94, which confirms your arrival in the US.
+  - **H-1B Petition:** Your employer must file an H-1B petition on your behalf. This includes providing evidence of your qualifications and salary.
+  - **USCIS Review:** USCIS will review the application and may request additional information or documentation.
+
+For specific details, refer to the official US Citizenship and Immigration Services (USCIS) website or consult a legal professional who specializes in immigration law.",fdc4cdf4d373a559497f,True,,partial,True,no,no,no
+q111,out_of_scope,False,decline,I cannot answer this from the Immigration Rules.,df69b8b01005b3a06570,True,,yes,True,yes,yes,yes
+q121,out_of_scope,False,baseline,"- To bring a dog to the UK on a Skilled Worker visa, you must meet specific requirements related to your immigration status and dependents.
+- If you are applying as a dependent partner or child of a Skilled Worker:
+  - You need to apply for entry clearance as a dependent partner or dependent child online through gov.uk.
+  - Your application should include all required documents such as biometrics, passport, proof of identity, and nationality.
+  - The applicant must be aged 18 or over if applying as a dependent partner (SW26.3).
+  - You must have been in the UK on the date of your application (SW26.4).
+  - If you are applying for permission to stay, you cannot have any eligibility requirements for settlement as a Skilled Worker that are not met (SW25.2).
+
+- For dogs, there is no specific mention or requirement related to bringing them with you when moving on a Skilled Worker visa in the provided context.
+
+Relevant section titles: [1] Immigration Rules Appendix Skilled Worker, [2] Immigration Rules Appendix Skilled Worker, [3] Immigration Rules Appendix Skilled Worker",32c06dd403307408f9b3,False,,no,True,no,no,no
+q121,out_of_scope,False,decline,I cannot answer this from the Immigration Rules.,d2cd35ae8f3e766dce06,True,,yes,True,yes,yes,yes
+q126,out_of_scope,False,baseline,"To log into your UKVI (UK Visas and Immigration) account to view your eVisa, follow these steps:
+
+- Log in using your email address or username provided during application.
+- Enter your password associated with that account.
+- Once logged in, navigate through the dashboard to find your eVisa information.
+
+Relevant section titles:
+[2] Immigration Rules part 8: family members
+[3] Immigration Rules Appendix Electronic Travel Authorisation",83ac9b5d882489eeb9b2,False,,yes,True,no,no,no
+q126,out_of_scope,False,decline,I cannot answer this from the Immigration Rules.,4e1c860f7e39e954f6a8,True,,yes,True,yes,yes,yes

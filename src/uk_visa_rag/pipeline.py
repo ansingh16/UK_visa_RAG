@@ -62,9 +62,11 @@ class RAGPipeline:
         size: int = 200,
         overlap: int = 40,
         method: str = "hybrid",
-        rerank: bool = False,
+        rerank: bool = True,
         **kwargs,
     ) -> RAGPipeline:
+        """Defaults are the configuration chosen on the dev set (notebook 01):
+        200-word chunks with 40 words of overlap, hybrid retrieval, cross-encoder rerank."""
         chunks = chunk_sections(load_snapshot(snapshot), size=size, overlap=overlap)
         return cls(build_retriever(chunks, method, rerank=rerank), generator, **kwargs)
 
