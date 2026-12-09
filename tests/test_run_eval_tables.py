@@ -18,8 +18,7 @@ def _df():
                     "rule_declined": (p == "decline") and (not answerable or i == 0),
                     "cites_gold": True if answerable else None,
                     "judge_correct": "yes" if answerable and i != 0 else "no",
-                    "judge_faithful": "yes",
-                    "judge_declined": "no",
+                    "rule_grounded": True,
                 }
             )
     return pd.DataFrame(rows)

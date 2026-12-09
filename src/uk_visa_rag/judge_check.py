@@ -57,6 +57,8 @@ def agreement(merged: pd.DataFrame) -> pd.DataFrame:
         else:
             variants = [("", h, j)]
         for name, hh, jj in variants:
+            # the "yes" value: True for the binary variant, the string "yes" otherwise
+            pos = True if name == "yes vs not yes" else "yes"
             rows.append(
                 {
                     "label": f"{label} {name}".strip(),
@@ -65,9 +67,8 @@ def agreement(merged: pd.DataFrame) -> pd.DataFrame:
                     if ok.any()
                     else float("nan"),
                     "kappa": round(cohen_kappa(hh, jj), 2),
-                    "human rate": round(float(pd.Series(hh).eq(True if name else "yes").mean()), 2)
-                    if label != "declined"
-                    else round(float((hh == "yes").mean()), 2),
+                    "human rate": round(float(np.mean(np.asarray(hh) == pos)), 2),
+                    "machine rate": round(float(np.mean(np.asarray(jj) == pos)), 2),
                 }
             )
     return pd.DataFrame(rows)
@@ -148,8 +149,12 @@ def main() -> None:
         sheet = pd.read_csv(args.dir / "sheet.csv", dtype=str).fillna("")
         key = pd.read_csv(args.dir / "sheet_key.csv")
         merged = sheet.merge(key, on="sheet_id").merge(
-            answers[["gen_key", "judge_correct", "judge_faithful", "judge_declined"]], on="gen_key"
+            answers[["gen_key", "judge_correct", "rule_grounded", "rule_declined"]], on="gen_key"
         )
+        # refusals are detected by rule, not by the judge
+        merged["judge_declined"] = merged["rule_declined"].map({True: "yes", False: "no"})
+        # faithfulness is checked by the grounding rule, not by the judge
+        merged["judge_faithful"] = merged["rule_grounded"].map({True: "yes", False: "no"})
         table = agreement(merged)
         by_type = []
         for t, g in merged.groupby("type"):

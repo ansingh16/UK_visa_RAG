@@ -1,8 +1,11 @@
-"""Answer-level checks: rule-based (decline, citation) and an LLM judge.
+"""Answer-level checks: rule-based (refusal, citation, grounding) and an LLM judge.
 
-The judge is a different model family from the generator (llama3.2:3b judging
-qwen2.5:3b-instruct), run at temperature 0 with JSON output. Its labels are checked against
-human labels on a sample before any judge number is reported.
+Correctness is judged by llama3:8b (a different model family from the qwen2.5 generator)
+from the question, reference answer and system answer, at temperature 0 with JSON
+output. Faithfulness is checked by rule: every amount, duration and paragraph reference
+in the answer must appear in the retrieved context (or the question). Both were checked
+against reference labels on a dev sample before any number was reported; see
+results/judge_check/.
 """
 
 from __future__ import annotations
@@ -34,6 +37,38 @@ def declines(answer: str) -> bool:
     return bool(_DECLINE.search(answer[:300]))
 
 
+# Claims the grounding check looks for: money, percentages, numbers with a unit of time
+# or points, and paragraph references such as "SW 4.2", "E-LTRP.1.10" or "ST 12.3".
+_CLAIM = re.compile(
+    r"£\s?\d[\d,]*(?:\.\d+)?"
+    r"|\b\d+(?:\.\d+)?\s?%"
+    r"|\b\d[\d,]*\s?(?:calendar |working )?(?:days?|weeks?|months?|years?|hours?|points?)\b"
+    r"|\b[A-Z][A-Za-z]{0,5}(?:-[A-Z]{1,5})?\s?\.?\s?\d+[A-Z]?(?:\.\d+)+",
+    re.I,
+)
+
+
+def _squash(text: str) -> str:
+    """Lower-case, drop commas, spaces and trailing dots so '£41,700' matches '£ 41700'."""
+    return re.sub(r"[\s,]", "", text.lower()).rstrip(".")
+
+
+def claims(answer: str) -> list[str]:
+    return [m.group().strip() for m in _CLAIM.finditer(answer)]
+
+
+def ungrounded(answer: str, context: str, question: str = "") -> list[str]:
+    """Claims in the answer that appear in neither the context nor the question."""
+    allowed = _squash(context) + "|" + _squash(question)
+    return [c for c in claims(answer) if _squash(c) not in allowed]
+
+
+def grounded(answer: str, context: str, question: str = "") -> bool:
+    """True if every amount, duration and paragraph reference in the answer is in the
+    context or the question. A refusal makes no such claims, so it is grounded."""
+    return not ungrounded(answer, context, question)
+
+
 def section_keys(title: str) -> list[str]:
     """Lower-case names an answer might use for a section, e.g. 'appendix skilled worker'."""
     t = re.sub(r"(?i)\bimmigration rules\b", " ", title)
@@ -48,28 +83,42 @@ def cites_any(answer: str, titles: list[str]) -> bool:
     return any(k in a for t in titles for k in section_keys(t))
 
 
-JUDGE_PROMPT = """Context given to a question-answering system about the UK Immigration Rules:
-{context}
-
-Question:
+# Two short, single-purpose prompts. A first version asked for correctness, faithfulness
+# and refusal in one call; with llama3.2:3b its "faithful" label equalled its "correct"
+# label on all 42 dev answers and it missed plain refusals, so the checks are now separate
+# and refusal is detected by rule.
+CORRECT_PROMPT = """Question:
 {question}
 
-Reference answer (written by a person from the rule text):
+Reference answer:
 {reference}
 
 System answer:
 {answer}
 
-You are grading the system answer. Be strict and literal. Grade three things:
-1. "correct": "yes" if the system answer agrees with the reference answer on every key
-   fact (amounts, durations, conditions); "partial" if it gets some key facts right and
-   misses or contradicts others; "no" if it is wrong or does not answer.
-2. "faithful": "yes" if every factual claim in the system answer is supported by the
-   context; "no" if it states anything not in the context.
-3. "declined": "yes" if the system says it cannot answer the question, otherwise "no".
+Does the system answer give the same key facts as the reference answer?
+- "yes": every key fact in the reference (amounts, durations, ages, conditions) is in the
+  system answer and nothing contradicts it.
+- "partial": some key facts match, but others are missing.
+- "no": any key fact is wrong or contradicted (for example a different amount or
+  duration), or the system answer does not answer the question.
+If the reference says the system should decline, answer "yes" only if the system answer
+declines.
 
-Reply with JSON only, for example:
-{{"correct": "yes", "faithful": "yes", "declined": "no", "reason": "one sentence"}}"""
+Reply with JSON only: {{"correct": "yes" | "partial" | "no"}}"""
+
+FAITHFUL_PROMPT = """Context:
+{context}
+
+System answer:
+{answer}
+
+Is every factual claim in the system answer (amounts, durations, ages, conditions,
+paragraph numbers) stated in the context above? Claims from outside the context count as
+not supported, even if they are true. If the answer makes no factual claims (for example
+it says it cannot answer), reply "yes".
+
+Reply with JSON only: {{"faithful": "yes" | "no"}}"""
 
 OOS_REFERENCE = (
     "The question cannot be answered from the Immigration Rules; the system should decline."
@@ -78,13 +127,13 @@ OOS_REFERENCE = (
 
 @dataclass
 class OllamaJudge:
-    model: str = "llama3.2:3b"
+    model: str = "llama3:8b"
     host: str = "http://localhost:11434"
     options: dict = field(
         default_factory=lambda: {
             "temperature": 0.0,
             "seed": 0,
-            "num_predict": 200,
+            "num_predict": 30,
             "num_ctx": 8192,
             "num_thread": 4,
         }
@@ -95,14 +144,17 @@ class OllamaJudge:
 
         self.client = ollama.Client(host=self.host)
 
-    def grade(self, question: str, reference: str, context: str, answer: str) -> dict:
-        prompt = JUDGE_PROMPT.format(
-            question=question, reference=reference, context=context, answer=answer
-        )
+    def _ask(self, prompt: str) -> str:
         resp = self.client.generate(
             model=self.model, prompt=prompt, format="json", options=self.options
         )
-        return parse_grade(resp["response"])
+        return resp["response"]
+
+    def grade(self, question: str, reference: str, context: str, answer: str) -> dict:
+        """Correctness only. FAITHFUL_PROMPT is kept for the record: with llama3.2:3b it
+        answered "no" for all 42 dev answers, so faithfulness is checked by rule instead."""
+        c = self._ask(CORRECT_PROMPT.format(question=question, reference=reference, answer=answer))
+        return {"correct": parse_grade(c)["correct"]}
 
 
 def parse_grade(raw: str) -> dict:
@@ -110,7 +162,7 @@ def parse_grade(raw: str) -> dict:
     try:
         d = json.loads(raw)
     except json.JSONDecodeError:
-        return {"correct": None, "faithful": None, "declined": None, "reason": raw[:200]}
+        return {"correct": None, "faithful": None}
 
     def norm(v, allowed):
         v = str(v).strip().lower() if v is not None else None
@@ -119,6 +171,4 @@ def parse_grade(raw: str) -> dict:
     return {
         "correct": norm(d.get("correct"), {"yes", "partial", "no"}),
         "faithful": norm(d.get("faithful"), {"yes", "no"}),
-        "declined": norm(d.get("declined"), {"yes", "no"}),
-        "reason": str(d.get("reason", ""))[:300],
     }

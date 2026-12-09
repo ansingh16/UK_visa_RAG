@@ -21,7 +21,13 @@ from pathlib import Path
 
 import pandas as pd
 
-from uk_visa_rag.answer_eval import OOS_REFERENCE, cites_any, declines
+from uk_visa_rag.answer_eval import (
+    CORRECT_PROMPT,
+    OOS_REFERENCE,
+    cites_any,
+    declines,
+    grounded,
+)
 from uk_visa_rag.chunking import chunk_sections
 from uk_visa_rag.evalset import load_items
 from uk_visa_rag.generation import PROMPTS, build_prompt, format_context
@@ -147,9 +153,9 @@ def answer_eval(items, sections, method, size, ov, prompts, cache_dir, out_dir, 
     for n, (it, top, p, _prompt, key) in enumerate(plan, start=1):
         g = gens.get(key)
         ref = it["answer"] if it["answerable"] else OOS_REFERENCE
-        jkey = hashlib.sha256(f"{judge.model}|{judge.options}|{key}|{ref}".encode()).hexdigest()[
-            :20
-        ]
+        jkey = hashlib.sha256(
+            f"{judge.model}|{judge.options}|{CORRECT_PROMPT}|{key}|{ref}".encode()
+        ).hexdigest()[:20]
         j = grades.get(jkey)
         if j is None:
             t0 = time.time()
@@ -176,8 +182,7 @@ def answer_eval(items, sections, method, size, ov, prompts, cache_dir, out_dir, 
                 "rule_declined": declines(g["answer"]),
                 "cites_gold": cites_any(g["answer"], gold_titles) if gold_titles else None,
                 "judge_correct": j["correct"],
-                "judge_faithful": j["faithful"],
-                "judge_declined": j["declined"],
+                "rule_grounded": grounded(g["answer"], format_context(top), it["question"]),
             }
         )
     return pd.DataFrame(rows)
@@ -192,7 +197,7 @@ def answer_table(df: pd.DataFrame) -> pd.DataFrame:
                 "prompt": p,
                 "correct (judge, answerable)": ci(a.judge_correct.eq("yes")),
                 "at least partly correct (judge)": ci(a.judge_correct.isin(["yes", "partial"])),
-                "faithful (judge, answerable)": ci(a.judge_faithful.eq("yes")),
+                "grounded (rule, answerable)": ci(a.rule_grounded),
                 "cites a gold section": ci(a.cites_gold.astype(bool)),
                 "declines out-of-scope (rule)": ci(o.rule_declined),
                 "wrongly declines answerable (rule)": ci(a.rule_declined),

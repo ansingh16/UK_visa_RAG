@@ -1,0 +1,34 @@
+[
+  {
+    "label": "correct 3-way",
+    "n": 42,
+    "agreement": 0.6,
+    "kappa": 0.25,
+    "human rate": 0.5,
+    "machine rate": 0.81
+  },
+  {
+    "label": "correct yes vs not yes",
+    "n": 42,
+    "agreement": 0.64,
+    "kappa": 0.29,
+    "human rate": 0.5,
+    "machine rate": 0.81
+  },
+  {
+    "label": "faithful",
+    "n": 42,
+    "agreement": 0.55,
+    "kappa": -0.02,
+    "human rate": 0.57,
+    "machine rate": 0.88
+  },
+  {
+    "label": "declined",
+    "n": 42,
+    "agreement": 0.98,
+    "kappa": 0.94,
+    "human rate": 0.24,
+    "machine rate": 0.26
+  }
+]
