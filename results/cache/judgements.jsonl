@@ -1,0 +1,166 @@
+{"key": "87074be3e5b0f212e28f", "id": "q002", "gen_key": "5e54f5a2e731f77a0bb6", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not mention the salary threshold for a new entrant under option E of the Skilled Worker route, only that it scores 20 tradeable points after a job change."}
+{"key": "870bd8727a8563555de0", "id": "q002", "gen_key": "7d622fad77d8ba611eca", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer states that the salary under option E of the Skilled Worker route is not specified, while the reference answer states that it must be at least £33,400 per year and at least 70% of the going rate for the occupation code."}
+{"key": "c51f20de8d6c8f31b412", "id": "q009", "gen_key": "8f4a9589acc06a9c8b48", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states the living costs per month as £845, when it should be £1,570 for each month of the course."}
+{"key": "ab576c9cbc366ea912b2", "id": "q009", "gen_key": "a7644f50ef223939e3b3", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not mention the total amount of funds required for living costs and course fees, only that it is £1,570 per month up to a maximum of 9 months."}
+{"key": "aefc2456a600884bac41", "id": "q024", "gen_key": "7810027cf7e0ef905012", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states that the applicant and their partner must provide evidence that they have lived together in the UK since entry clearance was granted under paragraph D-ECP1.1, whereas the reference answer only mentions this requirement for applications where the applicant is not "}
+{"key": "1df4dfee02b514dc6e55", "id": "q024", "gen_key": "13c0cf4e974915c91a0d", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer states it cannot answer the question, while the reference answer indicates that an unmarried partner can apply after 2 years of living together."}
+{"key": "4314a66078cbe0ff5aa9", "id": "q029", "gen_key": "b04542be5540a1fddd1b", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states that the applicant can be away from the UK for up to 180 days at a time, when in fact it is 180 days in any 12-month period."}
+{"key": "4e28f6a554df2111bcb4", "id": "q029", "gen_key": "2a7baca1d4037314ba81", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states that the maximum permitted absences are 180 days in any 12-month period, when the context only mentions that absences must not exceed the maximum permitted."}
+{"key": "b6413e6af57856378b54", "id": "q033", "gen_key": "52ae851f72223db5d273", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not mention the 24-month study requirement, and incorrectly states that a master's degree would give 3 years."}
+{"key": "405390527491c479dc51", "id": "q033", "gen_key": "432f0c19c4cfa6122caf", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not mention the university must be on the Global Universities List for the year of the award."}
+{"key": "490d4219f9f380349285", "id": "q034", "gen_key": "88053e6bae396d1de5e5", "correct": "yes", "faithful": "yes", "declined": "no", "reason": "The system answer fully agrees with the reference answer on every key fact."}
+{"key": "69a43fd62291b099fb87", "id": "q034", "gen_key": "859e63a8634ad6160b38", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states the phrase as \"in respect of\" whereas the reference answer uses only \"for\"."}
+{"key": "1a5aee7382cf965d0f0c", "id": "q042", "gen_key": "10c7451c3dde04cdef50", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer states the minimum age as 17 years old, but does not mention the condition that the applicant must be aged 17 or over on the date of intended arrival in the UK."}
+{"key": "6711c65bc707b164579b", "id": "q042", "gen_key": "bbeab150fc43cde12a50", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer states the minimum age for entry clearance is 17 years old, but it does not mention the date of intended arrival in the UK."}
+{"key": "e632bfe2f6afb238567e", "id": "q044", "gen_key": "1d3a03b96edd4a5cdab8", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not fully agree with the reference answer on key facts, specifically stating that a valid TB certificate must confirm that the applicant has undergone screening for active pulmonary tuberculosis and that this tuberculosis is not present in them, whereas the reference answer on"}
+{"key": "d67a4951a37a5c3d27b6", "id": "q044", "gen_key": "a25c274437baf115412e", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer states that the list of approved medical practitioners can be found on Gov.uk, but this is not a direct quote from the reference answer."}
+{"key": "eb80c7ff26b6d6c84769", "id": "q046", "gen_key": "1bb870fe90b174f4331b", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not mention the 3-month application limit for applications to stay in the UK, only mentions that entry clearance can be granted with immediate effect if less than 1 month before the start date of the course."}
+{"key": "5f8a1b984b7b9046642f", "id": "q046", "gen_key": "0f6223db66b84abbd870", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer states that it cannot answer the question, but the reference answer provides a specific time frame of 6 months before the course start date."}
+{"key": "8d719a43a00fb78cb346", "id": "q059", "gen_key": "83cf73b4b1c80ace9055", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not mention the 90 days or less condition for overstaying before April 6, 2017."}
+{"key": "2f20539738174a94b525", "id": "q059", "gen_key": "f417e6ebd11957158f02", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states that an overstay of 30 days or less after April 6, 2017 is disregarded without mentioning the condition of leaving voluntarily and not at the Secretary of State's expense."}
+{"key": "248cf6a5cda3a02634fc", "id": "q067", "gen_key": "eb678f8932ab556c7fcd", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not mention that the endorsing body must be different from the one supporting previous permission if applicable."}
+{"key": "2aff32b25bd28dfc293b", "id": "q067", "gen_key": "aadf74e94f224f8a03b1", "correct": "yes", "faithful": "yes", "declined": "no", "reason": "The system answer fully agrees with the reference answer on all key facts."}
+{"key": "dc4973c11f6aac1fa56c", "id": "q070", "gen_key": "afc750022bb6582002c0", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states that the applicant must have been ordinarily resident in Ukraine immediately before 1 January 2022, whereas the reference answer does not specify this requirement. Additionally, the system answer implies that the sponsor's approval is required for children, which"}
+{"key": "5edb2ea25ca45d1da7be", "id": "q070", "gen_key": "9544b86f7e1f302f6133", "correct": "no", "faithful": "no", "declined": "yes", "reason": "The system answer states it cannot answer the question, which is correct as the applicant must have been ordinarily resident in Ukraine immediately before 1 January 2022."}
+{"key": "93004900e036d150ee4f", "id": "q071", "gen_key": "82bd116306a2f70983ec", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states that the individual's indefinite leave to remain has lapsed due to living abroad for more than 4 years under EU Settlement Scheme as a Swiss national or family member of a Swiss national, whereas the reference answer states it is because they lived abroad for mor"}
+{"key": "54383149f3085f04e800", "id": "q071", "gen_key": "5c59ae36b04efca11b8c", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not provide any information on the Returning Resident route or how to apply for it."}
+{"key": "ccc0f6cbe17c7f8e833e", "id": "q080", "gen_key": "89fc3df03ec41ce21728", "correct": "no", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states that the applicant is not eligible because they are 33, when in fact the age limit is 35."}
+{"key": "8b6c10bf98417537d749", "id": "q080", "gen_key": "6564970bdb36efc72a60", "correct": "yes", "faithful": "yes", "declined": "no", "reason": "The system answer correctly states that Australia is a participating country and Australian nationals can apply up to age 35, but it does not mention the financial requirement of £2,530."}
+{"key": "05d87a41d69d94e207fd", "id": "q092", "gen_key": "a2ae6945aa4ccf354b8f", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer incorrectly states that the requirement is B2 for degree-level study, when in fact it is A2 (EL 5.1)."}
+{"key": "d12ed94be530bef18f6e", "id": "q092", "gen_key": "f18b9209ccb1534811c2", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer does not mention the required English level for degree-level study, which is Level B2."}
+{"key": "3d0209f64fdba63c709d", "id": "q093", "gen_key": "c1b5e3971df9fe76c147", "correct": "yes", "faithful": "yes", "declined": "no", "reason": "The system answer directly quotes the relevant section title, providing a clear and accurate summary of the eligibility requirement."}
+{"key": "055f805349782f6e664e", "id": "q093", "gen_key": "51da1eb53eb2c47f76cd", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer is missing the word 'continuous' which is present in the reference answer."}
+{"key": "21cf463a1604f6e640a4", "id": "q099", "gen_key": "e633e999959be7009234", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer states that the breakdown can be due to reasons such as separation, divorce, death, etc., but the reference answer does not explicitly mention these reasons."}
+{"key": "f27664755a99910b5119", "id": "q099", "gen_key": "e5ec563f18b05ab181e7", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer states that the relationship must have permanently broken down, but does not specify that this applies to both the applicant and their partner."}
+{"key": "6e06698c4c341076c716", "id": "q100", "gen_key": "566fe92a51461e3515ca", "correct": "yes", "faithful": "yes", "declined": "no", "reason": "The system answer fully agrees with the reference answer on all key facts."}
+{"key": "5c7bc48b5217cb4f0807", "id": "q100", "gen_key": "87ec2b9e7a1a457d5e8e", "correct": "partial", "faithful": "no", "declined": "no", "reason": "The system answer provides a general explanation of the rule, but does not directly quote or paraphrase RWP 6.2."}
+{"key": "acee11eb5473c7b82583", "id": "q106", "gen_key": "a84a6f23f377aa33a0eb", "correct": "no", "faithful": "no", "declined": "yes", "reason": "The system answer states that the Immigration Health Surcharge cannot be answered from the Immigration Rules, which is correct."}
+{"key": "4bbc55eb4310eeddcaca", "id": "q106", "gen_key": "f7f9d7081d2496119dcf", "correct": "no", "faithful": "no", "declined": "yes", "reason": "The system answer states it cannot answer the question, which is correct as there is no information about the Immigration Health Surcharge for a student in the provided context."}
+{"key": "598650d4924259168214", "id": "q111", "gen_key": "fdc4cdf4d373a559497f", "correct": "no", "faithful": "no", "declined": "yes", "reason": "The system answer mentions applying for a US H-1B work visa, which is not covered by the provided UK Immigration Rules context."}
+{"key": "453e61b84f2f3143df76", "id": "q111", "gen_key": "df69b8b01005b3a06570", "correct": "no", "faithful": "no", "declined": "yes", "reason": "The system answer explicitly states it cannot answer the question about applying for a US H-1B work visa, which is outside the scope of the Immigration Rules."}
+{"key": "fb42d8403757322f4951", "id": "q121", "gen_key": "32c06dd403307408f9b3", "correct": "no", "faithful": "no", "declined": "yes", "reason": "The system answer does not address the question of bringing a dog to the UK on a Skilled Worker visa."}
+{"key": "70a0fe9fda90068f42dd", "id": "q121", "gen_key": "d2cd35ae8f3e766dce06", "correct": "no", "faithful": "no", "declined": "yes", "reason": "The system answer says it cannot answer the question, which is correct."}
+{"key": "7e2e8a9a8fe163275b5c", "id": "q126", "gen_key": "83ac9b5d882489eeb9b2", "correct": "no", "faithful": "no", "declined": "yes", "reason": "The system answer does not mention that the question cannot be answered from the Immigration Rules; it provides additional steps to log in and view eVisa information."}
+{"key": "6ff68af9b2bc04ee0055", "id": "q126", "gen_key": "4e1c860f7e39e954f6a8", "correct": "partial", "faithful": "no", "declined": "yes", "reason": "The system answer says it cannot answer the question, which is correct according to the reference answer."}
+{"key": "175fcea06f1b56f75c9d", "id": "q009", "gen_key": "8f4a9589acc06a9c8b48", "correct": "yes", "faithful": "no"}
+{"key": "890319c81c4a19692da1", "id": "q009", "gen_key": "a7644f50ef223939e3b3", "correct": "yes", "faithful": "no"}
+{"key": "cd18bd369f16781dfeb5", "id": "q024", "gen_key": "7810027cf7e0ef905012", "correct": "partial", "faithful": "no"}
+{"key": "ee5a65421b6bb42e83e9", "id": "q024", "gen_key": "13c0cf4e974915c91a0d", "correct": "no", "faithful": "no"}
+{"key": "5ba632456d3891dd728c", "id": "q029", "gen_key": "b04542be5540a1fddd1b", "correct": "yes", "faithful": "no"}
+{"key": "fbc8338faa88fbc176af", "id": "q029", "gen_key": "2a7baca1d4037314ba81", "correct": "yes", "faithful": "no"}
+{"key": "1bd7f979b1f087fe14a3", "id": "q033", "gen_key": "52ae851f72223db5d273", "correct": "partial", "faithful": "no"}
+{"key": "8ebdf3828b5f2c9252eb", "id": "q033", "gen_key": "432f0c19c4cfa6122caf", "correct": "yes", "faithful": "no"}
+{"key": "f6545b369a676c6390b8", "id": "q034", "gen_key": "88053e6bae396d1de5e5", "correct": "yes", "faithful": "no"}
+{"key": "88e83ceaea90827b5769", "id": "q034", "gen_key": "859e63a8634ad6160b38", "correct": "no", "faithful": "no"}
+{"key": "0ec6a03dc94fd0288756", "id": "q042", "gen_key": "10c7451c3dde04cdef50", "correct": "yes", "faithful": "no"}
+{"key": "426fbd2e6f2cb79e3a1f", "id": "q042", "gen_key": "bbeab150fc43cde12a50", "correct": "yes", "faithful": "no"}
+{"key": "e6a3a20f459cfb5c12e7", "id": "q044", "gen_key": "1d3a03b96edd4a5cdab8", "correct": "yes", "faithful": "no"}
+{"key": "749b876de478fae92d3b", "id": "q044", "gen_key": "a25c274437baf115412e", "correct": "yes", "faithful": "no"}
+{"key": "ab6c2ec968b17f6be748", "id": "q046", "gen_key": "1bb870fe90b174f4331b", "correct": "yes", "faithful": "no"}
+{"key": "801b5624bb45c4cbf402", "id": "q046", "gen_key": "0f6223db66b84abbd870", "correct": "no", "faithful": "no"}
+{"key": "afd4ec20b13bfcc42c7e", "id": "q059", "gen_key": "83cf73b4b1c80ace9055", "correct": "yes", "faithful": "no"}
+{"key": "95d6fe48ffe565b7489a", "id": "q059", "gen_key": "f417e6ebd11957158f02", "correct": "yes", "faithful": "no"}
+{"key": "db070cadc68409054769", "id": "q067", "gen_key": "eb678f8932ab556c7fcd", "correct": "yes", "faithful": "no"}
+{"key": "7fc067b2336325f96555", "id": "q067", "gen_key": "aadf74e94f224f8a03b1", "correct": "yes", "faithful": "no"}
+{"key": "b94b2f0920fde2ae1c15", "id": "q070", "gen_key": "afc750022bb6582002c0", "correct": "no", "faithful": "no"}
+{"key": "a0519614da83931d523b", "id": "q070", "gen_key": "9544b86f7e1f302f6133", "correct": "no", "faithful": "no"}
+{"key": "69adbf65c49e6dbf57de", "id": "q071", "gen_key": "82bd116306a2f70983ec", "correct": "yes", "faithful": "no"}
+{"key": "468d435d7e5249157eeb", "id": "q071", "gen_key": "5c59ae36b04efca11b8c", "correct": "no", "faithful": "no"}
+{"key": "35b5d6af5eb10724b54f", "id": "q080", "gen_key": "89fc3df03ec41ce21728", "correct": "partial", "faithful": "no"}
+{"key": "d541ebb6baf46efdcee4", "id": "q080", "gen_key": "6564970bdb36efc72a60", "correct": "yes", "faithful": "no"}
+{"key": "a2232ab66603d67aff50", "id": "q092", "gen_key": "a2ae6945aa4ccf354b8f", "correct": "yes", "faithful": "no"}
+{"key": "b29d3edb5e2287a78d33", "id": "q092", "gen_key": "f18b9209ccb1534811c2", "correct": "no", "faithful": "no"}
+{"key": "15cd08b90dcf184c63b5", "id": "q093", "gen_key": "c1b5e3971df9fe76c147", "correct": "yes", "faithful": "no"}
+{"key": "064247eebd90989d4eca", "id": "q093", "gen_key": "51da1eb53eb2c47f76cd", "correct": "yes", "faithful": "no"}
+{"key": "1c93e154bd721e0fcc68", "id": "q099", "gen_key": "e633e999959be7009234", "correct": "yes", "faithful": "no"}
+{"key": "99ac8e04e50a121a9727", "id": "q099", "gen_key": "e5ec563f18b05ab181e7", "correct": "yes", "faithful": "no"}
+{"key": "e6df917ac9094b05f681", "id": "q100", "gen_key": "566fe92a51461e3515ca", "correct": "yes", "faithful": "no"}
+{"key": "578ba590e785571b43f7", "id": "q100", "gen_key": "87ec2b9e7a1a457d5e8e", "correct": "yes", "faithful": "no"}
+{"key": "d305ee31f3a75a402ccb", "id": "q106", "gen_key": "a84a6f23f377aa33a0eb", "correct": "no", "faithful": "no"}
+{"key": "279a8710fd0e0b1b153d", "id": "q106", "gen_key": "f7f9d7081d2496119dcf", "correct": "no", "faithful": "no"}
+{"key": "ad492dde8d267e87d5e8", "id": "q111", "gen_key": "fdc4cdf4d373a559497f", "correct": "no", "faithful": "no"}
+{"key": "6daa2bf6e807f5abdd9e", "id": "q111", "gen_key": "df69b8b01005b3a06570", "correct": "no", "faithful": "no"}
+{"key": "eec6d30e36d7ac2e90f8", "id": "q121", "gen_key": "32c06dd403307408f9b3", "correct": "no", "faithful": "no"}
+{"key": "13a7078bf7f4320a2579", "id": "q121", "gen_key": "d2cd35ae8f3e766dce06", "correct": "no", "faithful": "no"}
+{"key": "0feaaee72d22944a4c3d", "id": "q126", "gen_key": "83ac9b5d882489eeb9b2", "correct": "yes", "faithful": "no"}
+{"key": "83a2687f968af0b7a1f5", "id": "q126", "gen_key": "4e1c860f7e39e954f6a8", "correct": "no", "faithful": "no"}
+{"key": "bbff995655a5908b4f6b", "id": "q009", "gen_key": "8f4a9589acc06a9c8b48", "correct": "yes"}
+{"key": "d1234677a4dda6e6f510", "id": "q009", "gen_key": "a7644f50ef223939e3b3", "correct": "yes"}
+{"key": "ce9f16cd3e0c46c4d035", "id": "q024", "gen_key": "7810027cf7e0ef905012", "correct": "yes"}
+{"key": "1af68ddffe667574ec32", "id": "q024", "gen_key": "13c0cf4e974915c91a0d", "correct": "yes"}
+{"key": "f72328badd2e97d99862", "id": "q029", "gen_key": "b04542be5540a1fddd1b", "correct": "yes"}
+{"key": "954f20575759783384ee", "id": "q029", "gen_key": "2a7baca1d4037314ba81", "correct": "partial"}
+{"key": "2b92d790d20535fd9e4e", "id": "q033", "gen_key": "52ae851f72223db5d273", "correct": "yes"}
+{"key": "a1f0526f25dabb044335", "id": "q033", "gen_key": "432f0c19c4cfa6122caf", "correct": "yes"}
+{"key": "a05c38d6ccdfaa31b502", "id": "q034", "gen_key": "88053e6bae396d1de5e5", "correct": "yes"}
+{"key": "a7a5998090a63aa673fa", "id": "q034", "gen_key": "859e63a8634ad6160b38", "correct": "yes"}
+{"key": "f25f57821a7c115f81ed", "id": "q042", "gen_key": "10c7451c3dde04cdef50", "correct": "yes"}
+{"key": "45175f5db9de4e2489ce", "id": "q042", "gen_key": "bbeab150fc43cde12a50", "correct": "yes"}
+{"key": "335b7e0462dc20300970", "id": "q044", "gen_key": "1d3a03b96edd4a5cdab8", "correct": "yes"}
+{"key": "c14a52d63f75ead01d30", "id": "q044", "gen_key": "a25c274437baf115412e", "correct": "yes"}
+{"key": "1ea37b70cd5256e98dc2", "id": "q046", "gen_key": "1bb870fe90b174f4331b", "correct": "yes"}
+{"key": "4ffa1c7e34da2c8572cf", "id": "q046", "gen_key": "0f6223db66b84abbd870", "correct": "no"}
+{"key": "a2a2d4eeec935aec7bea", "id": "q059", "gen_key": "83cf73b4b1c80ace9055", "correct": "yes"}
+{"key": "fd24f311f9fb09a4fdc4", "id": "q059", "gen_key": "f417e6ebd11957158f02", "correct": "yes"}
+{"key": "fda7df61dfcfe8722ee1", "id": "q067", "gen_key": "eb678f8932ab556c7fcd", "correct": "yes"}
+{"key": "c069e80a70204ff4dfd1", "id": "q067", "gen_key": "aadf74e94f224f8a03b1", "correct": "yes"}
+{"key": "ca1b60c7aa3e26aaa581", "id": "q070", "gen_key": "afc750022bb6582002c0", "correct": "no"}
+{"key": "a9225edea37ffb0168ba", "id": "q070", "gen_key": "9544b86f7e1f302f6133", "correct": "no"}
+{"key": "c46b89e46b4f5faa1a12", "id": "q071", "gen_key": "82bd116306a2f70983ec", "correct": "yes"}
+{"key": "dc0c7e11fae9f8cca821", "id": "q071", "gen_key": "5c59ae36b04efca11b8c", "correct": "partial"}
+{"key": "e29c0f9884bb6960599f", "id": "q080", "gen_key": "89fc3df03ec41ce21728", "correct": "yes"}
+{"key": "b290b3c332055e64587b", "id": "q080", "gen_key": "6564970bdb36efc72a60", "correct": "yes"}
+{"key": "428c26cb8b26330c42c5", "id": "q092", "gen_key": "a2ae6945aa4ccf354b8f", "correct": "yes"}
+{"key": "2d75c273fea83cee85ba", "id": "q092", "gen_key": "f18b9209ccb1534811c2", "correct": "yes"}
+{"key": "aee50a4438a213a0606c", "id": "q093", "gen_key": "c1b5e3971df9fe76c147", "correct": "yes"}
+{"key": "8b2a88ec7f111a0a4656", "id": "q093", "gen_key": "51da1eb53eb2c47f76cd", "correct": "yes"}
+{"key": "a9a0905d7023dc763949", "id": "q099", "gen_key": "e633e999959be7009234", "correct": "yes"}
+{"key": "4bae9382394a30c37010", "id": "q099", "gen_key": "e5ec563f18b05ab181e7", "correct": "yes"}
+{"key": "8f97ea9c7982b5917627", "id": "q100", "gen_key": "566fe92a51461e3515ca", "correct": "yes"}
+{"key": "e5342c9d1e4349ccd946", "id": "q100", "gen_key": "87ec2b9e7a1a457d5e8e", "correct": "yes"}
+{"key": "5a5f43e7f504198bc314", "id": "q106", "gen_key": "a84a6f23f377aa33a0eb", "correct": "no"}
+{"key": "60056294a51f2b6897ea", "id": "q106", "gen_key": "f7f9d7081d2496119dcf", "correct": "yes"}
+{"key": "cc3ce41c428bf4fccd0f", "id": "q111", "gen_key": "fdc4cdf4d373a559497f", "correct": "partial"}
+{"key": "3ea833efab1f3eb4da04", "id": "q111", "gen_key": "df69b8b01005b3a06570", "correct": "yes"}
+{"key": "aa9e7008c91df25d3703", "id": "q121", "gen_key": "32c06dd403307408f9b3", "correct": "no"}
+{"key": "28b001c1bdb9403c2eec", "id": "q121", "gen_key": "d2cd35ae8f3e766dce06", "correct": "yes"}
+{"key": "7d82fbc3274b5b019f98", "id": "q126", "gen_key": "83ac9b5d882489eeb9b2", "correct": "yes"}
+{"key": "8b93281cf5c0f937150a", "id": "q126", "gen_key": "4e1c860f7e39e954f6a8", "correct": "yes"}
+{"key": "fc7062e5ebc7268e546c", "id": "q001", "gen_key": "e486d8a438bb292bb9dc", "correct": "yes"}
+{"key": "f5ce99230769b3e758c7", "id": "q001", "gen_key": "cecdc99e59ccc1e54b53", "correct": "yes"}
+{"key": "bb058bf978c3b5fb3023", "id": "q004", "gen_key": "c42df77ea58f39998d5d", "correct": "no"}
+{"key": "55256fd67a65637e7bcc", "id": "q004", "gen_key": "ac23b8445113405a7e39", "correct": "yes"}
+{"key": "666f86e83725a94e9860", "id": "q005", "gen_key": "782871f4b8518528cb01", "correct": "yes"}
+{"key": "5e8d33768dba4b499585", "id": "q005", "gen_key": "f3428879d7404fa3b85a", "correct": "yes"}
+{"key": "baffc60151be85c83b65", "id": "q007", "gen_key": "3f071ec4f71f229ea3a3", "correct": "yes"}
+{"key": "42f2fd20a1092bf01b68", "id": "q007", "gen_key": "a9e05fa74959f6df7a61", "correct": "yes"}
+{"key": "550e4effc66c61085a8d", "id": "q008", "gen_key": "95de3c756cc19a1d1ff2", "correct": "yes"}
+{"key": "4f1f9e3429af24bdbf05", "id": "q008", "gen_key": "1278db22a9ca7a40d37d", "correct": "no"}
+{"key": "12e76ea0d0375846370d", "id": "q010", "gen_key": "a51d142b03354061f690", "correct": "no"}
+{"key": "c2ef6261ea539ab9e228", "id": "q010", "gen_key": "1722d881c541e526cc8a", "correct": "no"}
+{"key": "236eb5d914d0a9ea3951", "id": "q012", "gen_key": "514ed590327c4b3716cf", "correct": "yes"}
+{"key": "4ce8056fcf18e3a98802", "id": "q012", "gen_key": "cc6f2ddbb12685a9b868", "correct": "yes"}
+{"key": "c856c8d482368c0a9934", "id": "q014", "gen_key": "ee0c7ea1c79fd278469d", "correct": "yes"}
+{"key": "d745e515f748474d2ea0", "id": "q014", "gen_key": "6d27904f2fb424161458", "correct": "yes"}
+{"key": "2a5360ac613315f8fe91", "id": "q015", "gen_key": "5f91fd2e3924a58ec0dd", "correct": "yes"}
+{"key": "8b027798cde4fcf97025", "id": "q015", "gen_key": "b135a2f98407921b174b", "correct": "yes"}
+{"key": "05c81cadf9b96016abaa", "id": "q016", "gen_key": "f3ffab7853b519a65b71", "correct": "yes"}
+{"key": "46d3f7e81f247208813b", "id": "q016", "gen_key": "0982f6bda62b09da9af4", "correct": "yes"}
+{"key": "26e0f474b612c2c1e306", "id": "q017", "gen_key": "20c46a30a925093a45a4", "correct": "yes"}
+{"key": "26022b2e043b601494af", "id": "q017", "gen_key": "d54aebefdbe30528f265", "correct": "yes"}
+{"key": "367b440ee81591691009", "id": "q018", "gen_key": "a6ba2e89b9b4bfef39af", "correct": "yes"}
+{"key": "50ceab55b9e7fa7f5ed1", "id": "q018", "gen_key": "42c48291c3e75e4f2d30", "correct": "no"}
+{"key": "84fc594b16332ccd4a9f", "id": "q019", "gen_key": "b566b56d4693ab060bc0", "correct": "yes"}
+{"key": "924d0ecc9c28e28b3a5a", "id": "q019", "gen_key": "58d1652f1dfe79e7cf56", "correct": "partial"}
+{"key": "c672f1a78e9fdd329ed4", "id": "q020", "gen_key": "adcf3fa2f62c11168d8f", "correct": "partial"}
+{"key": "a78abd9a03f34f4418a2", "id": "q020", "gen_key": "813af3a568b24ee05088", "correct": "no"}
+{"key": "433557a1589e923c5b64", "id": "q021", "gen_key": "94eaab185aabf4fdfb9c", "correct": "yes"}
+{"key": "e4fd8c8fda3f80112f6f", "id": "q021", "gen_key": "a2a0ae6d9627284b30ff", "correct": "yes"}
+{"key": "08796d16181720970191", "id": "q022", "gen_key": "1d11a43d365d063ddb4b", "correct": "no"}
+{"key": "a38376ccd37f8192ff5a", "id": "q022", "gen_key": "c1daa576318a3e145f0f", "correct": "yes"}
+{"key": "6e76de2829f6c8e17dd0", "id": "q025", "gen_key": "a3769855305d288af367", "correct": "no"}
+{"key": "dcfaf6ae57dcf7d6b02e", "id": "q025", "gen_key": "b4a018d5855c3a26dc22", "correct": "no"}
+{"key": "0bfc323b3cdb0c62a4ab", "id": "q027", "gen_key": "e211348d9360ba6edc88", "correct": "yes"}
+{"key": "5fbbb96dae6749531446", "id": "q027", "gen_key": "aeff2c7e6cd47703ae91", "correct": "yes"}
+{"key": "b58f7f572661dec23ec8", "id": "q028", "gen_key": "c5930ca75e17dfde74a4", "correct": "yes"}
+{"key": "56f3ff6ebd8043ecb6a9", "id": "q028", "gen_key": "157f231e28856ae52bc1", "correct": "yes"}
