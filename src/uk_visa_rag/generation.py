@@ -7,22 +7,32 @@ from typing import Protocol
 
 from uk_visa_rag.chunking import Chunk
 
-# The prompt the project shipped with (kept word for word as the baseline).
-BASELINE = """You are an assistant helping with UK Immigration Rules.
+# Both prompts put the context and question first and the instructions last. The shared
+# prefix lets Ollama reuse its cache for the second prompt on the same question, which
+# roughly halves generation time on a CPU. The instruction wording is the shipped prompt's.
+_HEAD = """Context:
+{context}
+
+Question: {question}
+
+"""
+
+# The instructions the project shipped with, word for word (the baseline).
+BASELINE = (
+    _HEAD
+    + """You are an assistant helping with UK Immigration Rules.
 Use the provided context ONLY. Ignore clauses marked "DELETED".
 Give clear, concise answers in plain English.
 If rules are complex, summarize them in bullet points.
 At the end, cite the relevant section titles.
 
-Context:
-{context}
-
-Question: {question}
-
 Answer:"""
+)
 
 # One change: say explicitly what to do when the context does not hold the answer.
-DECLINE = """You are an assistant helping with UK Immigration Rules.
+DECLINE = (
+    _HEAD
+    + """You are an assistant helping with UK Immigration Rules.
 Use the provided context ONLY. Ignore clauses marked "DELETED".
 If the context does not contain the answer, or the question is not about the UK
 Immigration Rules, reply "I cannot answer this from the Immigration Rules." and stop.
@@ -31,12 +41,8 @@ Give clear, concise answers in plain English.
 If rules are complex, summarize them in bullet points.
 At the end, cite the relevant section titles.
 
-Context:
-{context}
-
-Question: {question}
-
 Answer:"""
+)
 
 PROMPTS = {"baseline": BASELINE, "decline": DECLINE}
 
@@ -62,7 +68,7 @@ class OllamaGenerator:
     and ``num_ctx`` is set explicitly so a long context is never cut silently.
     """
 
-    model: str = "mistral:instruct"
+    model: str = "qwen2.5:3b-instruct"
     host: str = "http://localhost:11434"
     options: dict = field(
         default_factory=lambda: {

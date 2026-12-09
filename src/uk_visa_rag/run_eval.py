@@ -240,6 +240,20 @@ def prompt_comparison(df: pd.DataFrame, a="baseline", b="decline") -> pd.DataFra
     return pd.DataFrame(rows)
 
 
+def stratified_items(items: list[dict], n: int, seed: int) -> list[dict]:
+    """About *n* items, each type in proportion to its share, in a fixed random order."""
+    import random
+
+    rng = random.Random(seed)
+    out = []
+    types = sorted({it["type"] for it in items})
+    for t in types:
+        group = [it for it in items if it["type"] == t]
+        k = max(1, round(n * len(group) / len(items)))
+        out.extend(rng.sample(group, min(k, len(group))))
+    return sorted(out, key=lambda it: it["id"])
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Rerun the evaluation and write results tables.")
     ap.add_argument("--split", choices=["dev", "test"], default="dev")
@@ -249,6 +263,9 @@ def main() -> None:
     ap.add_argument("--chunks", default="200/40")
     ap.add_argument("--out", type=Path, default=Path("results"))
     ap.add_argument("--limit", type=int, default=None, help="first N items only (smoke runs)")
+    ap.add_argument(
+        "--sample", type=int, default=None, help="stratified subset of N items (dev only)"
+    )
     args = ap.parse_args()
     if args.split == "test" and not args.confirm_test:
         raise SystemExit("The test set is scored once, at the end. Pass --confirm-test.")
@@ -257,6 +274,10 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     sections = load_snapshot(DEFAULT_SNAPSHOT)
     items = load_items(Path("evalset") / f"{args.split}.jsonl")[: args.limit]
+    if args.sample:
+        if args.split == "test":
+            raise SystemExit("The test set is always scored in full.")
+        items = stratified_items(items, args.sample, seed=11)
     cache = Path("data/cache/emb")
     if args.split == "test":
         with open(out / "test_runs.log", "a") as fh:
@@ -313,13 +334,13 @@ def main() -> None:
             ["baseline", "decline"],
             cache,
             out,
-            OllamaGenerator(),
-            OllamaJudge(),
+            gen := OllamaGenerator(),
+            judge := OllamaJudge(),
         )
         df.to_csv(out / f"answers_{args.split}.csv", index=False)
         md += [
-            f"## Answers ({args.method}, {args.chunks} chunks, top {TOP_K}, mistral:instruct; "
-            "judge llama3:8b)\n",
+            f"## Answers ({args.method}, {args.chunks} chunks, top {TOP_K}, generator "
+            f"{gen.model}, judge {judge.model})\n",
             answer_table(df).to_markdown(index=False),
             "\n",
             "## Prompt change: decline vs baseline (paired)\n",

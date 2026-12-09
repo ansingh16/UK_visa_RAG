@@ -25,7 +25,12 @@ def test_context_carries_section_titles(sections):
 def test_prompts_differ_only_in_the_decline_instruction():
     assert "cannot answer this from the Immigration Rules" in DECLINE
     assert "cannot answer" not in BASELINE
-    assert BASELINE.splitlines()[:2] == DECLINE.splitlines()[:2]
+    # context and question come first, so both prompts share a cacheable prefix
+    head = BASELINE[: BASELINE.index("You are")]
+    assert DECLINE.startswith(head) and head.startswith("Context:")
+    base_lines = BASELINE.splitlines()
+    extra = [ln for ln in DECLINE.splitlines() if ln not in base_lines]
+    assert len(extra) == 3  # the decline instruction is the only difference
 
 
 def test_pipeline_answers_each_question_independently(sections):

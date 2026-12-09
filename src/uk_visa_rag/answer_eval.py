@@ -1,7 +1,7 @@
 """Answer-level checks: rule-based (decline, citation) and an LLM judge.
 
-The judge is a different model family from the generator (llama3:8b judging
-mistral:instruct), run at temperature 0 with JSON output. Its labels are checked against
+The judge is a different model family from the generator (llama3.2:3b judging
+qwen2.5:3b-instruct), run at temperature 0 with JSON output. Its labels are checked against
 human labels on a sample before any judge number is reported.
 """
 
@@ -78,7 +78,7 @@ OOS_REFERENCE = (
 
 @dataclass
 class OllamaJudge:
-    model: str = "llama3:8b"
+    model: str = "llama3.2:3b"
     host: str = "http://localhost:11434"
     options: dict = field(
         default_factory=lambda: {

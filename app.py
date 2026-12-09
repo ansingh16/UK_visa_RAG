@@ -13,7 +13,7 @@ Run locally (needs Ollama running)::
 Configuration is read from the environment:
 
     UK_VISA_SNAPSHOT    snapshot file (default: data/snapshot/rules_2026-12-08.jsonl.gz)
-    UK_VISA_LLM_MODEL   Ollama model name (default: mistral:instruct)
+    UK_VISA_LLM_MODEL   Ollama model name (default: qwen2.5:3b-instruct)
     OLLAMA_URL          Ollama server URL (default: http://localhost:11434)
 """
 
@@ -33,7 +33,7 @@ from uk_visa_rag.generation import OllamaGenerator  # noqa: E402
 from uk_visa_rag.pipeline import DEFAULT_SNAPSHOT, RAGPipeline  # noqa: E402
 
 SNAPSHOT = os.environ.get("UK_VISA_SNAPSHOT", str(DEFAULT_SNAPSHOT))
-LLM_MODEL = os.environ.get("UK_VISA_LLM_MODEL", "mistral:instruct")
+LLM_MODEL = os.environ.get("UK_VISA_LLM_MODEL", "qwen2.5:3b-instruct")
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
 
 EXAMPLE_QUESTIONS = [
